@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="burning_shadows" data-name="burning shadows" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 491">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #ede1cd;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41, .cls-42, .cls-43, .cls-44, .cls-45, .cls-46, .cls-47, .cls-48, .cls-49, .cls-50, .cls-51, .cls-52, .cls-53, .cls-54, .cls-55, .cls-56, .cls-57, .cls-58, .cls-59, .cls-60, .cls-61, .cls-62, .cls-63, .cls-64, .cls-65, .cls-66, .cls-67, .cls-68 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-21, .cls-22, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39, .cls-40, .cls-41, .cls-42, .cls-43, .cls-44, .cls-45, .cls-46, .cls-47, .cls-48, .cls-49, .cls-50, .cls-51, .cls-52, .cls-53, .cls-54, .cls-55, .cls-56, .cls-57, .cls-58, .cls-59, .cls-60, .cls-61, .cls-62, .cls-63, .cls-64, .cls-65, .cls-66, .cls-67, .cls-68 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke: #d4cec2;
+      }
+
+      .cls-3 {
+        stroke: #c3c0bb;
+      }
+
+      .cls-4 {
+        stroke: #c8c4bd;
+      }
+
+      .cls-5 {
+        stroke: #f0e3ce;
+      }
+
+      .cls-6 {
+        stroke: #ccc7bf;
+      }
+
+      .cls-7 {
+        stroke: #dbd3c5;
+      }
+
+      .cls-8 {
+        stroke: #d7d0c4;
+      }
+
+      .cls-9 {
+        stroke: #d6cfc3;
+      }
+
+      .cls-10 {
+        stroke: #e3d9c9;
+      }
+
+      .cls-11 {
+        stroke: #d5cfc3;
+      }
+
+      .cls-12 {
+        stroke: #ddd5c6;
+      }
+
+      .cls-13 {
+        stroke: #cdc8bf;
+      }
+
+      .cls-14 {
+        stroke: #cec8bf;
+      }
+
+      .cls-15 {
+        stroke: #bcbbb8;
+      }
+
+      .cls-16 {
+        stroke: #eee1cd;
+      }
+
+      .cls-17 {
+        stroke: #bebcb9;
+      }
+
+      .cls-18 {
+        stroke: #b6b6b5;
+      }
+
+      .cls-69, .cls-20 {
+        fill: #fff;
+      }
+
+      .cls-19 {
+        stroke: #b4b5b4;
+      }
+
+      .cls-20 {
+        stroke: #000;
+      }
+
+      .cls-21 {
+        stroke: #b5b6b5;
+      }
+
+      .cls-22 {
+        stroke: #c2bfba;
+      }
+
+      .cls-23 {
+        stroke: #b9b9b7;
+      }
+
+      .cls-24 {
+        stroke: #ece0cd;
+      }
+
+      .cls-25 {
+        stroke: #e2d8c8;
+      }
+
+      .cls-26 {
+        stroke: #e5dbca;
+      }
+
+      .cls-27 {
+        stroke: #b3b4b4;
+      }
+
+      .cls-28 {
+        stroke: #b8b8b6;
+      }
+
+      .cls-29 {
+        stroke: #eadecc;
+      }
+
+      .cls-30 {
+        stroke: #c5c2bc;
+      }
+
+      .cls-31 {
+        stroke: #ded5c7;
+      }
+
+      .cls-32 {
+        stroke: #dcd4c6;
+      }
+
+      .cls-33 {
+        stroke: #bbbab7;
+      }
+
+      .cls-34 {
+        stroke: #c9c5bd;
+      }
+
+      .cls-35 {
+        stroke: #dfd6c7;
+      }
+
+      .cls-36 {
+        stroke: #c7c3bc;
+      }
+
+      .cls-37 {
+        stroke: #bab9b7;
+      }
+
+      .cls-38 {
+        stroke: #b7b7b6;
+      }
+
+      .cls-39 {
+        stroke: #cbc6be;
+      }
+
+      .cls-40 {
+        stroke: #bfbdb9;
+      }
+
+      .cls-41 {
+        stroke: #e0d7c8;
+      }
+
+      .cls-42 {
+        stroke: #d9d2c5;
+      }
+
+      .cls-43 {
+        stroke: #d1cbc1;
+      }
+
+      .cls-44 {
+        stroke: #f1e4cf;
+      }
+
+      .cls-45 {
+        stroke: #c0beba;
+      }
+
+      .cls-46 {
+        stroke: #dad2c5;
+      }
+
+      .cls-47 {
+        stroke: #cfc9c0;
+      }
+
+      .cls-48 {
+        stroke: #bdbcb8;
+      }
+
+      .cls-49 {
+        stroke: #e4dac9;
+      }
+
+      .cls-50 {
+        stroke: #e7dcca;
+      }
+
+      .cls-51 {
+        stroke: #e9decb;
+      }
+
+      .cls-52 {
+        stroke: #c1bfba;
+      }
+
+      .cls-53 {
+        stroke: #d2cbc1;
+      }
+
+      .cls-54 {
+        stroke: #c6c2bc;
+      }
+
+      .cls-55 {
+        stroke: #f3e5d0;
+      }
+
+      .cls-56 {
+        stroke: #c4c1bb;
+      }
+
+      .cls-57 {
+        stroke: #e8ddcb;
+      }
+
+      .cls-58 {
+        stroke: #f4e6d0;
+      }
+
+      .cls-59 {
+        stroke: #d8d1c4;
+      }
+
+      .cls-60 {
+        stroke: #e6dbca;
+      }
+
+      .cls-61 {
+        stroke: #d3ccc2;
+      }
+
+      .cls-62 {
+        stroke: #f2e4cf;
+      }
+
+      .cls-63 {
+        stroke: #efe2ce;
+      }
+
+      .cls-64 {
+        stroke: #d0cac0;
+      }
+
+      .cls-65 {
+        stroke: #d3cdc2;
+      }
+
+      .cls-66 {
+        stroke: #cac5be;
+      }
+
+      .cls-67 {
+        stroke: #ebdfcc;
+      }
+
+      .cls-68 {
+        stroke: #e1d8c8;
+      }
+    </style>
+  </defs>
+  <g>
+    <ellipse class="cls-58" cx="271.7" cy="247.44" rx="189.55" ry="191.23"/>
+    <ellipse class="cls-55" cx="271.72" cy="247.46" rx="186.77" ry="188.43"/>
+    <ellipse class="cls-62" cx="271.74" cy="247.48" rx="183.99" ry="185.63"/>
+    <ellipse class="cls-44" cx="271.76" cy="247.5" rx="181.22" ry="182.83"/>
+    <ellipse class="cls-5" cx="271.78" cy="247.52" rx="178.44" ry="180.03"/>
+    <ellipse class="cls-63" cx="271.8" cy="247.54" rx="175.67" ry="177.23"/>
+    <ellipse class="cls-16" cx="271.82" cy="247.57" rx="172.89" ry="174.43"/>
+    <ellipse class="cls-1" cx="271.84" cy="247.59" rx="170.11" ry="171.63"/>
+    <ellipse class="cls-24" cx="271.86" cy="247.61" rx="167.34" ry="168.83"/>
+    <ellipse class="cls-67" cx="271.88" cy="247.63" rx="164.56" ry="166.03"/>
+    <ellipse class="cls-29" cx="271.9" cy="247.65" rx="161.79" ry="163.22"/>
+    <ellipse class="cls-51" cx="271.92" cy="247.67" rx="159.01" ry="160.42"/>
+    <ellipse class="cls-57" cx="271.94" cy="247.69" rx="156.23" ry="157.62"/>
+    <ellipse class="cls-50" cx="271.97" cy="247.71" rx="153.46" ry="154.82"/>
+    <ellipse class="cls-60" cx="271.99" cy="247.73" rx="150.68" ry="152.02"/>
+    <ellipse class="cls-26" cx="272.01" cy="247.75" rx="147.91" ry="149.22"/>
+    <ellipse class="cls-49" cx="272.03" cy="247.77" rx="145.13" ry="146.42"/>
+    <ellipse class="cls-10" cx="272.05" cy="247.79" rx="142.35" ry="143.62"/>
+    <ellipse class="cls-25" cx="272.07" cy="247.81" rx="139.58" ry="140.82"/>
+    <ellipse class="cls-68" cx="272.09" cy="247.83" rx="136.8" ry="138.02"/>
+    <ellipse class="cls-41" cx="272.11" cy="247.86" rx="134.03" ry="135.22"/>
+    <ellipse class="cls-35" cx="272.13" cy="247.88" rx="131.25" ry="132.42"/>
+    <ellipse class="cls-31" cx="272.15" cy="247.9" rx="128.47" ry="129.62"/>
+    <ellipse class="cls-12" cx="272.17" cy="247.92" rx="125.7" ry="126.82"/>
+    <ellipse class="cls-32" cx="272.19" cy="247.94" rx="122.92" ry="124.02"/>
+    <ellipse class="cls-7" cx="272.21" cy="247.96" rx="120.15" ry="121.22"/>
+    <ellipse class="cls-46" cx="272.23" cy="247.98" rx="117.37" ry="118.41"/>
+    <ellipse class="cls-42" cx="272.25" cy="248" rx="114.6" ry="115.61"/>
+    <ellipse class="cls-59" cx="272.27" cy="248.02" rx="111.82" ry="112.81"/>
+    <ellipse class="cls-8" cx="272.29" cy="248.04" rx="109.04" ry="110.01"/>
+    <ellipse class="cls-9" cx="272.31" cy="248.06" rx="106.27" ry="107.21"/>
+    <ellipse class="cls-11" cx="272.34" cy="248.08" rx="103.49" ry="104.41"/>
+    <ellipse class="cls-2" cx="272.36" cy="248.1" rx="100.72" ry="101.61"/>
+    <ellipse class="cls-65" cx="272.38" cy="248.13" rx="97.94" ry="98.81"/>
+    <ellipse class="cls-61" cx="272.4" cy="248.15" rx="95.16" ry="96.01"/>
+    <ellipse class="cls-53" cx="272.42" cy="248.17" rx="92.39" ry="93.21"/>
+    <ellipse class="cls-43" cx="272.44" cy="248.19" rx="89.61" ry="90.41"/>
+    <ellipse class="cls-64" cx="272.46" cy="248.21" rx="86.84" ry="87.61"/>
+    <ellipse class="cls-47" cx="272.48" cy="248.23" rx="84.06" ry="84.81"/>
+    <ellipse class="cls-14" cx="272.5" cy="248.25" rx="81.28" ry="82.01"/>
+    <ellipse class="cls-13" cx="272.52" cy="248.27" rx="78.51" ry="79.21"/>
+    <ellipse class="cls-6" cx="272.54" cy="248.29" rx="75.73" ry="76.41"/>
+    <ellipse class="cls-39" cx="272.56" cy="248.31" rx="72.96" ry="73.6"/>
+    <ellipse class="cls-66" cx="272.58" cy="248.33" rx="70.18" ry="70.8"/>
+    <ellipse class="cls-34" cx="272.6" cy="248.35" rx="67.4" ry="68"/>
+    <ellipse class="cls-4" cx="272.62" cy="248.37" rx="64.63" ry="65.2"/>
+    <ellipse class="cls-36" cx="272.64" cy="248.4" rx="61.85" ry="62.4"/>
+    <ellipse class="cls-54" cx="272.66" cy="248.42" rx="59.08" ry="59.6"/>
+    <ellipse class="cls-30" cx="272.68" cy="248.44" rx="56.3" ry="56.8"/>
+    <ellipse class="cls-56" cx="272.71" cy="248.46" rx="53.52" ry="54"/>
+    <ellipse class="cls-3" cx="272.73" cy="248.48" rx="50.75" ry="51.2"/>
+    <ellipse class="cls-22" cx="272.75" cy="248.5" rx="47.97" ry="48.4"/>
+    <ellipse class="cls-52" cx="272.77" cy="248.52" rx="45.2" ry="45.6"/>
+    <ellipse class="cls-45" cx="272.79" cy="248.54" rx="42.42" ry="42.8"/>
+    <ellipse class="cls-40" cx="272.81" cy="248.56" rx="39.64" ry="40"/>
+    <ellipse class="cls-17" cx="272.83" cy="248.58" rx="36.87" ry="37.2"/>
+    <ellipse class="cls-48" cx="272.85" cy="248.6" rx="34.09" ry="34.4"/>
+    <ellipse class="cls-15" cx="272.87" cy="248.62" rx="31.32" ry="31.6"/>
+    <ellipse class="cls-33" cx="272.89" cy="248.64" rx="28.54" ry="28.79"/>
+    <ellipse class="cls-37" cx="272.91" cy="248.66" rx="25.76" ry="25.99"/>
+    <ellipse class="cls-23" cx="272.93" cy="248.69" rx="22.99" ry="23.19"/>
+    <ellipse class="cls-28" cx="272.95" cy="248.71" rx="20.21" ry="20.39"/>
+    <ellipse class="cls-38" cx="272.97" cy="248.73" rx="17.44" ry="17.59"/>
+    <ellipse class="cls-18" cx="272.99" cy="248.75" rx="14.66" ry="14.79"/>
+    <ellipse class="cls-21" cx="273.01" cy="248.77" rx="11.89" ry="11.99"/>
+    <ellipse class="cls-19" cx="273.03" cy="248.79" rx="9.11" ry="9.19"/>
+    <ellipse class="cls-27" cx="273.05" cy="248.81" rx="6.33" ry="6.39"/>
+  </g>
+  <g>
+    <path class="cls-69" d="M272.2,245.69H82.39c.44-21.87,6.04-76.57,47.56-124.04,50.09-57.28,117.81-64.8,137.37-65.74.42,0,.93,0,1.51,0,19.34,0,86.47,4.2,138.51,58.26,8.33,8.65,50.02,55.33,52.91,124.53.53,12.78-.29,25.72-2.46,38.45l-185.58-31.46Z"/>
+    <path d="M268.83,56.4c10.08,0,30.62,1.06,54.94,8.18,32.48,9.51,60.47,26.31,83.21,49.93,8.31,8.63,49.89,55.18,52.77,124.21.53,12.58-.27,25.31-2.37,37.85l-73.44-12.45-111.64-18.93h-.08s-.08-.01-.08-.01H82.9c.36-15.75,2.84-32.37,7.2-48.11,7.83-28.26,21.36-53.52,40.22-75.09,22.24-25.42,50.3-43.98,83.41-55.14,17.51-5.9,36.54-9.61,53.56-10.43.44,0,.94,0,1.52,0h0ZM268.83,55.4c-.58,0-1.1,0-1.53,0-13.01.63-84.75,5.35-137.72,65.91-44.5,50.88-47.42,108.78-47.69,124.86h190.24c62.02,10.51,124.05,21.03,186.07,31.54,1.66-9.6,3.22-23.05,2.56-39.05-2.98-71.39-47.24-118.82-53.05-124.86-53.86-55.96-122.9-58.42-138.87-58.42h0Z"/>
+  </g>
+  <ellipse class="cls-20" cx="273.31" cy="247.7" rx="11.76" ry="11.87"/>
+</svg>

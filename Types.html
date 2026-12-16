@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2b2b2d">
+  <title>Pokemon Types | Booster Mania</title>
+  <link rel="stylesheet" href="https://use.typekit.net/qxt4htw.css">
+  <link rel="stylesheet" href="styleTypes.css">
+</head>
+<body id="top">
+  <header class="hero propability-hero">
+    <nav class="nav">
+      <div class="logo">
+        Pokemon Centre<br>
+        Booster Mania
+      </div>
+      <div class="links">
+        <a href="Index.html">Home</a>
+        <a href="Prices.html">Prices</a>
+        <a href="Pull Rates.html">Pull Rates</a>
+        <a href="Rare Distribution.html">Rare Distribution</a>
+      </div>
+    </nav>
+    <div class="content">
+      <h1>Types</h1>
+    </div>
+  </header>
+
+  <main class="rare-content">
+    <section class="rare-section rare-overview" aria-labelledby="types-overview-title">
+      <div class="rare-copy">
+        <div class="rare-heading">
+          <h2 id="types-overview-title">Pokemon Types</h2>
+          <span class="gradient-rule" aria-hidden="true"></span>
+        </div>
+        <span class="eyebrow">Type Lookup</span>
+        <p>
+          The purpose of a categorical chart was to show the different pokemon types in each set, and if a set has more of a 
+          specific type than another. By average, the most common type of pokemon in all the sets chosen were Grass, Water, and Colorless.
+        </p>
+        <div class="type-frequency" role="img" aria-label="Type frequency scale: lighter colors mean fewer Pokemon of that type, and darker colors mean more.">
+          <span class="type-frequency-title">Frequency</span>
+          <span class="type-frequency-bar" aria-hidden="true"></span>
+          <span class="type-frequency-labels" aria-hidden="true">
+            <span>Fewer Pokemon</span>
+            <span>More Pokemon</span>
+          </span>
+        </div>
+        <div class="type-lookup" aria-label="Pokemon type lookup">
+          <label for="type-search">Search a generation and their most expensive card from the most popular Type</label>
+          <input id="type-search" type="search" list="lookup-options" placeholder="Enter a generation">
+          <datalist id="lookup-options">
+              <option value="Generation 1">
+              <option value="Generation 2">
+              <option value="Generation 3">
+              <option value="Generation 4">
+              <option value="Generation 5">
+              <option value="Generation 6">
+              <option value="Generation 7">
+              <option value="Generation 8">
+              <option value="Generation 9">
+          </datalist>
+          <div class="type-chips" aria-label="Choose a generation">
+            <!-- Selects Generation 1 and shows its information. -->
+            <button type="button" data-generation="1" aria-pressed="false">Base</button>
+            <!-- Selects Generation 2 and shows its information. -->
+            <button type="button" data-generation="2" aria-pressed="false">Aquapolis</button>
+            <!-- Selects Generation 3 and shows its information. -->
+            <button type="button" data-generation="3" aria-pressed="false">Holon Phantoms</button>
+            <!-- Selects Generation 4 and shows its information. -->
+            <button type="button" data-generation="4" aria-pressed="false">Majestic Dawn</button>
+            <!-- Selects Generation 5 and shows its information. -->
+            <button type="button" data-generation="5" aria-pressed="false">Dragons Exhalted</button>
+            <!-- Selects Generation 6 and shows its information. -->
+            <button type="button" data-generation="6" aria-pressed="false">Evolutions</button>
+            <!-- Selects Generation 7 and shows its information. -->
+            <button type="button" data-generation="7" aria-pressed="false">Burning Shadows</button>
+            <!-- Selects Generation 8 and shows its information. -->
+            <button type="button" data-generation="8" aria-pressed="false">Shining Fates</button>
+            <!-- Selects Generation 9 and shows its information. -->
+            <button type="button" data-generation="9" aria-pressed="false">Prismatic Evolutions</button>
+          </div>
+          
+          <div class="metric-selector" id="metric-selector" hidden>
+            <span class="metric-label">Choose a category</span>
+            <div class="type-chips" aria-label="Choose a statistic">
+              <!-- Displays the popular card for the selected generation. -->
+              <button type="button" data-metric="Most Popular Card" aria-pressed="false">Most Popular Card</button>
+            </div>
+          </div>
+          <div class="popular-card-display" id="popular-card-display" hidden aria-live="polite">
+            <figure data-generation-card="1" hidden>
+              <img src="venosaur base.png" alt="Venusaur from the Base Set">
+              <figcaption>Venusaur · Base Set</figcaption>
+            </figure>
+            <figure data-generation-card="2" hidden>
+              <img src="muk aqua.png" alt="Muk from Aquapolis">
+              <figcaption>Muk · Aquapolis</figcaption>
+            </figure>
+            <figure data-generation-card="3" hidden>
+              <img src="ray holon.png" alt="Rayquaza from Holon Phantoms">
+              <figcaption>Rayquaza · Holon Phantoms</figcaption>
+            </figure>
+            <figure data-generation-card="4" hidden>
+              <img src="garchomp majestic.png" alt="Garchomp from Majestic Dawn">
+              <figcaption>Garchomp · Majestic Dawn</figcaption>
+            </figure>
+            <figure data-generation-card="5" hidden>
+              <img src="serperior dragons.png" alt="Serperior from Dragons Exalted">
+              <figcaption>Serperior · Dragons Exalted</figcaption>
+            </figure>
+            <figure data-generation-card="6" hidden>
+              <img src="blatoise evo.png" alt="Mega Blatoise from Evolutions">
+              <figcaption>Mega Blatoise · Evolutions</figcaption>
+            </figure>
+            <figure data-generation-card="7" hidden>
+              <img src="machamp burning.png" alt="Machamp from Burning Shadows">
+              <figcaption>Machamp · Burning Shadows</figcaption>
+            </figure>
+            <figure data-generation-card="8" hidden>
+              <img src="applin shining.png" alt="Applin from Shining Fates">
+              <figcaption>Applin · Shining Fates</figcaption>
+            </figure>
+            <figure data-generation-card="9" hidden>
+              <img src="eeve prismatic.png" alt="Eevee from Prismatic Evolutions">
+              <figcaption>Eevee · Prismatic Evolutions</figcaption>
+            </figure>
+          </div>
+          <div class="lookup-result" aria-live="polite">
+            <p data-lookup-message="default">Choose a generation.</p>
+            <p data-lookup-message="generation-1" hidden>The Base Set holds majority grass type pokemon in its cards.</p>
+            <p data-lookup-message="generation-2" hidden>Aquapolis holds majority Grass types. (ironic)</p>
+            <p data-lookup-message="generation-3" hidden>Holon Phantoms holds majority Steel types.</p>
+            <p data-lookup-message="generation-4" hidden>Majestic Dawn holds majority Colorless types.</p>
+            <p data-lookup-message="generation-5" hidden>Dragons Exalted holds majority Grass types.</p>
+            <p data-lookup-message="generation-6" hidden>Evolutions holds majority Water types.</p>
+            <p data-lookup-message="generation-7" hidden>Burning Shadows holds majority Fighting types.</p>
+            <p data-lookup-message="generation-8" hidden>Shining Fates holds majority Grass types.</p>
+            <p data-lookup-message="generation-9" hidden>Prismatic Evolutions holds majority Colorless types.</p>
+            <p data-lookup-message="metric-1-popular" hidden>The Venusaur from the base set is the most expensive Grass Type Card.</p>
+            <p data-lookup-message="metric-2-popular" hidden>The most expensive grass type card for Aquapolis is the Muk.</p>
+            <p data-lookup-message="metric-3-popular" hidden>The most expensive steel type card for Holon Phantoms is the Rayquaza.</p>
+            <p data-lookup-message="metric-4-popular" hidden>The most expensive colorless type card for Majestic Dawn is the Garchomp.</p>
+            <p data-lookup-message="metric-5-popular" hidden>The most expensive grass type card for Dragons Exalted is the Serperior.</p>
+            <p data-lookup-message="metric-6-popular" hidden>The most expensive water type card for Evolutions is the Mega Blastoise.</p>
+            <p data-lookup-message="metric-7-popular" hidden>The most expensive fighting type card for Burning Shadows is the Machamp.</p>
+            <p data-lookup-message="metric-8-popular" hidden>The most expensive grass type card for Shining Fates is the Applin.</p>
+            <p data-lookup-message="metric-9-popular" hidden>The most expensive colorless type card for Prismatic Evolutions is the Eevee EX.</p>
+          </div>
+        </div>
+      </div>
+      <img class="types-reg-chart" src="types reg chart.svg" alt="Pokemon type icon chart">
+    </section>
+
+    <section class="rare-section rare-details" aria-labelledby="types-details-title">
+      <div class="rare-heading">
+        <h2 id="types-details-title">Visual Type Distribution Frequency</h2>
+        <span class="gradient-rule" aria-hidden="true"></span>
+      </div>
+      <span class="eyebrow">Chart Analysis</span>
+      <p class="rare-details-copy">
+        The purpose of this chart was to visually show the types of pokemon that each set holds, as well as if a certain type
+        is more saturated with pokemon. The bigger a type icon is, the more pokemon of that type are in the set. The smaller a type icon is, 
+        the less pokemon of that type are in the set.
+      </p>
+      <div class="type-icon-legend" role="list" aria-label="Pokemon card type icon legend">
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon" src="grass.svg" alt="" aria-hidden="true">Grass</div>
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon" src="fire.svg" alt="" aria-hidden="true">Fire</div>
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon" src="water.svg" alt="" aria-hidden="true">Water</div>
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon" src="lightning.svg" alt="" aria-hidden="true">Lightning</div>
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon" src="psychic.svg" alt="" aria-hidden="true">Psychic</div>
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon" src="fighting.svg" alt="" aria-hidden="true">Fighting</div>
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon" src="dark.svg" alt="" aria-hidden="true">Darkness</div>
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon type-icon-steel" src="steel.svg" alt="" aria-hidden="true">Metal</div>
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon" src="colorless.svg" alt="" aria-hidden="true">Colorless</div>
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon" src="dragon.svg" alt="" aria-hidden="true">Dragon</div>
+        <div class="type-icon-legend-item" role="listitem"><img class="type-icon" src="fairy.svg" alt="" aria-hidden="true">Fairy</div>
+      </div>
+      <img class="rare-feature-panel types-icon-chart" src="types icon chart.svg" alt="Pokemon type matchup chart">
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="footer-content">
+      <span class="section-label">THANKS FOR STOPPING BY</span>
+      <div class="footer-line"></div>
+      <a href="#top" class="footer-top-button">
+        <span>↑</span> BACK TO TOP
+      </a>
+      <div class="footer-bottom">
+        <p>© 2026 BOOSTER MANIA</p>
+        <p>MADE WITH ♡ FOR POKEMON COLLECTORS</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const typeSearch = document.getElementById("type-search");
+    const lookupMessages = document.querySelectorAll("[data-lookup-message]");
+    const metricSelector = document.getElementById("metric-selector");
+    const popularCardDisplay = document.getElementById("popular-card-display");
+    const generationButtons = document.querySelectorAll("[data-generation]");
+    const generationInfo = document.querySelectorAll("[data-generation-info]");
+    const generationCards = document.querySelectorAll("[data-generation-card]");
+    const metricButtons = document.querySelectorAll("[data-metric]");
+    let selectedGeneration = "";
+
+    function showLookupMessage(messageId) {
+      lookupMessages.forEach(message => {
+        message.hidden = message.dataset.lookupMessage !== messageId;
+      });
+    }
+
+    function selectGeneration(generation) {
+      selectedGeneration = generation;
+      typeSearch.value = `Generation ${generation}`;
+      generationInfo.forEach(info => {
+        info.hidden = info.dataset.generationInfo !== generation;
+      });
+      generationButtons.forEach(button => {
+        const isSelected = button.dataset.generation === generation;
+        button.classList.toggle("selected", isSelected);
+        button.setAttribute("aria-pressed", String(isSelected));
+      });
+      metricButtons.forEach(button => {
+        button.classList.remove("selected");
+        button.setAttribute("aria-pressed", "false");
+      });
+      metricSelector.hidden = false;
+      popularCardDisplay.hidden = true;
+      generationCards.forEach(card => {
+        card.hidden = true;
+      });
+      showLookupMessage(`generation-${generation}`);
+    }
+
+    generationButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        selectGeneration(button.dataset.generation);
+      });
+    });
+
+    metricButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        popularCardDisplay.hidden = false;
+        generationCards.forEach(card => {
+          card.hidden = card.dataset.generationCard !== selectedGeneration;
+        });
+        metricButtons.forEach(metricButton => {
+          const isSelected = metricButton === button;
+          metricButton.classList.toggle("selected", isSelected);
+          metricButton.setAttribute("aria-pressed", String(isSelected));
+        });
+        showLookupMessage(`metric-${selectedGeneration}-popular`);
+      });
+    });
+
+    typeSearch.addEventListener("input", () => {
+      const match = typeSearch.value.trim().match(/^generation\s+([1-9])$/i);
+      if (match) {
+        selectGeneration(match[1]);
+        return;
+      }
+
+      selectedGeneration = "";
+      generationInfo.forEach(info => {
+        info.hidden = true;
+      });
+      generationButtons.forEach(button => {
+        button.classList.remove("selected");
+        button.setAttribute("aria-pressed", "false");
+      });
+      metricSelector.hidden = true;
+      showLookupMessage("default");
+    });
+  </script>
+</body>
+</html>

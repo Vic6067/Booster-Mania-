@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_10" data-name="Layer 10" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256.96 676.21">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: url(#Holographic_6-2);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-2, .cls-4, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14 {
+        fill: none;
+      }
+
+      .cls-15 {
+        fill: #99f;
+      }
+
+      .cls-2 {
+        stroke: url(#Holographic_6-9);
+      }
+
+      .cls-16 {
+        letter-spacing: 0em;
+      }
+
+      .cls-3, .cls-17, .cls-18 {
+        fill: #fff;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-11 {
+        stroke: #fff;
+      }
+
+      .cls-19 {
+        letter-spacing: 0em;
+      }
+
+      .cls-20 {
+        letter-spacing: -.05em;
+      }
+
+      .cls-5 {
+        fill: url(#Metallic_12);
+        stroke-width: .5px;
+      }
+
+      .cls-6 {
+        stroke: url(#Holographic_6-4);
+      }
+
+      .cls-7 {
+        stroke: url(#Holographic_6-6);
+      }
+
+      .cls-18 {
+        font-family: FranklinGothic-Demi, 'Franklin Gothic Demi';
+        font-size: 13px;
+        font-weight: 300;
+      }
+
+      .cls-8 {
+        stroke: url(#Holographic_6);
+        stroke-width: 2px;
+      }
+
+      .cls-9 {
+        stroke: url(#Holographic_6-7);
+      }
+
+      .cls-21 {
+        fill: #fc6;
+      }
+
+      .cls-10 {
+        stroke: url(#Holographic_6-8);
+      }
+
+      .cls-11 {
+        font-family: FranklinGothic-Book, 'Franklin Gothic Book';
+        font-size: 25.88px;
+      }
+
+      .cls-12 {
+        stroke: url(#Holographic_6-5);
+      }
+
+      .cls-13 {
+        stroke: url(#Holographic_6-10);
+      }
+
+      .cls-22 {
+        fill: #2e2e2e;
+      }
+
+      .cls-14 {
+        stroke: url(#Holographic_6-3);
+      }
+    </style>
+    <linearGradient id="Holographic_6" data-name="Holographic 6" x1="64.34" y1="222.52" x2="81.7" y2="222.52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7db4dc"/>
+      <stop offset=".03" stop-color="#7eb8dc"/>
+      <stop offset=".06" stop-color="#84c4df"/>
+      <stop offset=".09" stop-color="#8cd9e4"/>
+      <stop offset=".1" stop-color="#91e3e7"/>
+      <stop offset=".11" stop-color="#98e3e6"/>
+      <stop offset=".15" stop-color="#afe6e4"/>
+      <stop offset=".19" stop-color="#c0e8e3"/>
+      <stop offset=".24" stop-color="#cae9e2"/>
+      <stop offset=".3" stop-color="#ceeae2"/>
+      <stop offset=".43" stop-color="#f2eedd"/>
+      <stop offset=".43" stop-color="#efebce"/>
+      <stop offset=".44" stop-color="#ede9bd"/>
+      <stop offset=".44" stop-color="#ebe7b3"/>
+      <stop offset=".45" stop-color="#ebe7b0"/>
+      <stop offset=".52" stop-color="#ebe3b0"/>
+      <stop offset=".58" stop-color="#ecd9b0"/>
+      <stop offset=".6" stop-color="#edd3b1"/>
+      <stop offset=".63" stop-color="#ecceb9"/>
+      <stop offset=".69" stop-color="#ecc2d2"/>
+      <stop offset=".7" stop-color="#ecbeda"/>
+      <stop offset=".73" stop-color="#dfb8da"/>
+      <stop offset=".84" stop-color="#afa3dd"/>
+      <stop offset=".9" stop-color="#9d9cdf"/>
+      <stop offset=".96" stop-color="#8aa9dd"/>
+      <stop offset="1" stop-color="#7db4dc"/>
+    </linearGradient>
+    <linearGradient id="Holographic_6-2" data-name="Holographic 6" x1="56.01" y1="197.72" x2="73.36" y2="197.72" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-3" data-name="Holographic 6" x1="72.29" y1="197.72" x2="89.64" y2="197.72" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-4" data-name="Holographic 6" x1="55.22" y1="174.58" x2="72.57" y2="174.58" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-5" data-name="Holographic 6" x1="71.5" y1="174.58" x2="88.85" y2="174.58" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-6" data-name="Holographic 6" x1="63.36" y1="164.24" x2="80.71" y2="164.24" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-7" data-name="Holographic 6" x1="57.54" y1="144.34" x2="71.71" y2="144.34" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-8" data-name="Holographic 6" x1="70.84" y1="144.34" x2="85.01" y2="144.34" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-9" data-name="Holographic 6" x1="56.89" y1="131.52" x2="71.07" y2="131.52" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-10" data-name="Holographic 6" x1="71.05" y1="131.35" x2="85.23" y2="131.35" xlink:href="#Holographic_6"/>
+    <linearGradient id="Metallic_12" data-name="Metallic 12" x1="68.86" y1="103.66" x2="81.35" y2="103.66" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#16152e"/>
+      <stop offset="0" stop-color="#1d203f"/>
+      <stop offset=".01" stop-color="#303a67"/>
+      <stop offset=".02" stop-color="#3d4e84"/>
+      <stop offset=".03" stop-color="#465995"/>
+      <stop offset=".03" stop-color="#495e9c"/>
+      <stop offset=".03" stop-color="#455994"/>
+      <stop offset=".04" stop-color="#354171"/>
+      <stop offset=".05" stop-color="#282f56"/>
+      <stop offset=".05" stop-color="#1f2242"/>
+      <stop offset=".06" stop-color="#191a36"/>
+      <stop offset=".07" stop-color="#181833"/>
+      <stop offset=".08" stop-color="#1c1c3c"/>
+      <stop offset=".1" stop-color="#292957"/>
+      <stop offset=".11" stop-color="#2f2f63"/>
+      <stop offset=".14" stop-color="#24234c"/>
+      <stop offset=".18" stop-color="#1c1b3c"/>
+      <stop offset=".21" stop-color="#1a1937"/>
+      <stop offset=".22" stop-color="#1c1b3b"/>
+      <stop offset=".25" stop-color="#22224a"/>
+      <stop offset=".26" stop-color="#2b2b5d"/>
+      <stop offset=".3" stop-color="#434390"/>
+      <stop offset=".3" stop-color="#49499c"/>
+      <stop offset=".32" stop-color="#5554b5"/>
+      <stop offset=".35" stop-color="#4a4a9e"/>
+      <stop offset=".36" stop-color="#444491"/>
+      <stop offset=".37" stop-color="#40418a"/>
+      <stop offset=".38" stop-color="#3e3f86"/>
+      <stop offset=".39" stop-color="#404089"/>
+      <stop offset=".39" stop-color="#42418c"/>
+      <stop offset=".41" stop-color="#48479a"/>
+      <stop offset=".43" stop-color="#5958bf"/>
+      <stop offset=".44" stop-color="#5d5cc7"/>
+      <stop offset=".44" stop-color="#605fcb"/>
+      <stop offset=".46" stop-color="#7574e7"/>
+      <stop offset=".49" stop-color="#8281f8"/>
+      <stop offset=".5" stop-color="#8786ff"/>
+      <stop offset=".52" stop-color="#8180f7"/>
+      <stop offset=".55" stop-color="#7271e4"/>
+      <stop offset=".58" stop-color="#5d5cc7"/>
+      <stop offset=".61" stop-color="#4a499e"/>
+      <stop offset=".65" stop-color="#3b3a7e"/>
+      <stop offset=".68" stop-color="#302f66"/>
+      <stop offset=".71" stop-color="#2a2958"/>
+      <stop offset=".74" stop-color="#282754"/>
+      <stop offset=".77" stop-color="#2b2b5c"/>
+      <stop offset=".82" stop-color="#343570"/>
+      <stop offset=".85" stop-color="#282855"/>
+      <stop offset=".87" stop-color="#1b1b3a"/>
+      <stop offset=".89" stop-color="#171730"/>
+      <stop offset=".91" stop-color="#181833"/>
+      <stop offset=".92" stop-color="#1e1d3f"/>
+      <stop offset=".94" stop-color="#262652"/>
+      <stop offset=".95" stop-color="#33326d"/>
+      <stop offset=".97" stop-color="#43428f"/>
+      <stop offset=".97" stop-color="#4a499e"/>
+      <stop offset=".98" stop-color="#474698"/>
+      <stop offset=".98" stop-color="#403f8a"/>
+      <stop offset=".99" stop-color="#353471"/>
+      <stop offset=".99" stop-color="#25244f"/>
+      <stop offset="1" stop-color="#16152e"/>
+    </linearGradient>
+  </defs>
+  <rect class="cls-22" x="-2.31" y="-.17" width="266.92" height="678.42"/>
+  <rect class="cls-3" x="74.97" y="614.48" width="8.78" height="7.83"/>
+  <ellipse class="cls-3" cx="79.44" cy="594.02" rx="6.34" ry="5.18"/>
+  <polygon class="cls-3" points="83.47 573.76 79.92 571.46 76.15 573.51 77.72 570.04 74.17 567.75 78.69 567.9 80.27 564.42 81.49 567.99 86.02 568.14 82.25 570.19 83.47 573.76"/>
+  <polygon class="cls-3" points="49.64 525.44 46.08 523.14 42.31 525.19 43.89 521.72 40.33 519.43 44.86 519.58 46.43 516.1 47.66 519.67 52.18 519.82 48.41 521.87 49.64 525.44"/>
+  <polygon class="cls-3" points="67.5 525.44 63.95 523.14 60.18 525.19 61.75 521.72 58.2 519.43 62.72 519.58 64.3 516.1 65.52 519.67 70.05 519.82 66.28 521.87 67.5 525.44"/>
+  <polygon class="cls-3" points="66.25 550 62.7 547.7 58.93 549.75 60.5 546.28 56.95 543.99 61.48 544.14 63.05 540.66 64.27 544.23 68.8 544.38 65.03 546.43 66.25 550"/>
+  <polygon class="cls-3" points="84.12 550 80.57 547.7 76.8 549.75 78.37 546.28 74.82 543.99 79.34 544.14 80.91 540.66 82.14 544.23 86.66 544.38 82.9 546.43 84.12 550"/>
+  <polygon class="cls-3" points="85.37 525.44 81.82 523.14 78.05 525.19 79.62 521.72 76.07 519.43 80.59 519.58 82.16 516.1 83.39 519.67 87.91 519.82 84.14 521.87 85.37 525.44"/>
+  <polygon class="cls-4" points="75.98 493.66 72.43 491.37 68.66 493.42 70.23 489.95 66.68 487.65 71.2 487.8 72.77 484.33 74 487.9 78.52 488.04 74.76 490.1 75.98 493.66"/>
+  <polygon class="cls-4" points="67.19 504.42 63.63 502.13 59.86 504.18 61.44 500.71 57.88 498.41 62.41 498.56 63.98 495.09 65.2 498.66 69.73 498.8 65.96 500.86 67.19 504.42"/>
+  <polygon class="cls-4" points="85.05 504.42 81.5 502.13 77.73 504.18 79.3 500.71 75.75 498.41 80.27 498.56 81.84 495.09 83.07 498.66 87.6 498.8 83.83 500.86 85.05 504.42"/>
+  <polygon class="cls-17" points="68.01 460.92 64.45 458.63 60.69 460.68 62.26 457.21 58.7 454.91 63.23 455.06 64.8 451.59 66.03 455.15 70.55 455.3 66.78 457.36 68.01 460.92"/>
+  <polygon class="cls-17" points="67.86 473.09 64.3 470.8 60.54 472.85 62.11 469.38 58.55 467.08 63.08 467.23 64.65 463.76 65.88 467.33 70.4 467.48 66.63 469.53 67.86 473.09"/>
+  <polygon class="cls-17" points="85.72 473.09 82.17 470.8 78.4 472.85 79.97 469.38 76.42 467.08 80.95 467.23 82.52 463.76 83.74 467.33 88.27 467.48 84.5 469.53 85.72 473.09"/>
+  <polygon class="cls-17" points="86.01 460.65 82.46 458.35 78.69 460.41 80.26 456.93 76.71 454.64 81.23 454.79 82.81 451.31 84.03 454.88 88.56 455.03 84.79 457.08 86.01 460.65"/>
+  <polygon class="cls-21" points="72.95 444.51 69.4 442.21 65.63 444.27 67.2 440.79 63.65 438.5 68.17 438.65 69.75 435.17 70.97 438.74 75.5 438.89 71.73 440.94 72.95 444.51"/>
+  <polygon class="cls-21" points="55.57 444.55 52.02 442.25 48.25 444.31 49.82 440.84 46.27 438.54 50.79 438.69 52.36 435.22 53.59 438.78 58.11 438.93 54.34 440.99 55.57 444.55"/>
+  <polygon class="cls-21" points="90.96 444.23 87.4 441.94 83.63 443.99 85.21 440.52 81.65 438.22 86.18 438.37 87.75 434.9 88.98 438.47 93.5 438.61 89.73 440.67 90.96 444.23"/>
+  <polygon class="cls-21" points="85.02 425.79 81.25 423.71 80.63 427.51 78.3 424.23 75.81 427.43 75.37 423.61 71.51 425.57 73.04 421.96 68.57 422.29 71.79 419.61 67.59 418.25 71.85 417.03 68.76 414.25 73.21 414.73 71.84 411.07 75.61 413.16 76.22 409.35 78.56 412.63 81.05 409.43 81.49 413.26 85.35 411.3 83.81 414.91 88.29 414.57 85.07 417.25 89.27 418.61 85.01 419.83 88.1 422.62 83.65 422.14 85.02 425.79"/>
+  <polygon class="cls-21" points="66.54 402.14 63.4 400.19 63.23 403.29 61.12 400.45 59.42 402.94 58.76 399.76 55.88 401.14 56.8 398.25 53.3 398.26 55.61 396.24 52.2 394.86 55.45 394.11 52.78 391.63 56.33 392.3 54.95 389.2 58.09 391.14 58.26 388.04 60.37 390.89 62.06 388.4 62.73 391.58 65.6 390.2 64.69 393.08 68.18 393.08 65.87 395.1 69.29 396.47 66.04 397.22 68.7 399.71 65.16 399.04 66.54 402.14"/>
+  <polygon class="cls-21" points="66.54 402.14 63.4 400.19 63.23 403.29 61.12 400.45 59.42 402.94 58.76 399.76 55.88 401.14 56.8 398.25 53.3 398.26 55.61 396.24 52.2 394.86 55.45 394.11 52.78 391.63 56.33 392.3 54.95 389.2 58.09 391.14 58.26 388.04 60.37 390.89 62.06 388.4 62.73 391.58 65.6 390.2 64.69 393.08 68.18 393.08 65.87 395.1 69.29 396.47 66.04 397.22 68.7 399.71 65.16 399.04 66.54 402.14"/>
+  <polygon class="cls-21" points="85.47 402.57 82.33 400.62 82.16 403.72 80.04 400.87 78.35 403.36 77.69 400.18 74.81 401.56 75.72 398.68 72.23 398.68 74.54 396.67 71.12 395.29 74.37 394.54 71.71 392.06 75.26 392.72 73.87 389.62 77.01 391.57 77.19 388.47 79.3 391.32 80.99 388.83 81.65 392.01 84.53 390.62 83.62 393.51 87.11 393.5 84.8 395.52 88.22 396.9 84.97 397.65 87.63 400.13 84.08 399.47 85.47 402.57"/>
+  <polygon class="cls-21" points="65.24 380.98 62.1 379.03 61.93 382.13 59.82 379.29 58.12 381.78 57.46 378.6 54.58 379.98 55.49 377.1 52 377.1 54.31 375.08 50.9 373.7 54.15 372.96 51.48 370.47 55.03 371.14 53.65 368.04 56.79 369.99 56.96 366.88 59.07 369.73 60.76 367.24 61.42 370.42 64.3 369.04 63.39 371.92 66.88 371.92 64.57 373.94 67.99 375.31 64.74 376.06 67.4 378.55 63.86 377.88 65.24 380.98"/>
+  <polygon class="cls-21" points="65.24 380.98 62.1 379.03 61.93 382.13 59.82 379.29 58.12 381.78 57.46 378.6 54.58 379.98 55.49 377.1 52 377.1 54.31 375.08 50.9 373.7 54.15 372.96 51.48 370.47 55.03 371.14 53.65 368.04 56.79 369.99 56.96 366.88 59.07 369.73 60.76 367.24 61.42 370.42 64.3 369.04 63.39 371.92 66.88 371.92 64.57 373.94 67.99 375.31 64.74 376.06 67.4 378.55 63.86 377.88 65.24 380.98"/>
+  <polygon class="cls-21" points="84.17 381.41 81.03 379.46 80.86 382.56 78.74 379.71 77.05 382.2 76.39 379.02 73.51 380.4 74.42 377.52 70.93 377.52 73.24 375.51 69.82 374.13 73.07 373.38 70.41 370.9 73.96 371.56 72.57 368.46 75.71 370.41 75.89 367.31 78 370.16 79.69 367.67 80.35 370.85 83.23 369.46 82.32 372.35 85.81 372.34 83.5 374.36 86.92 375.74 83.67 376.49 86.33 378.97 82.78 378.31 84.17 381.41"/>
+  <polygon class="cls-21" points="73.97 364.9 70.83 362.95 70.66 366.05 68.55 363.21 66.85 365.69 66.19 362.51 63.31 363.9 64.23 361.01 60.73 361.02 63.04 359 59.63 357.62 62.88 356.87 60.21 354.39 63.76 355.05 62.38 351.95 65.52 353.9 65.69 350.8 67.8 353.65 69.49 351.16 70.16 354.34 73.03 352.96 72.12 355.84 75.61 355.84 73.3 357.85 76.72 359.23 73.47 359.98 76.13 362.47 72.59 361.8 73.97 364.9"/>
+  <path class="cls-15" d="M74.61,341.91v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-15" d="M65.95,319.73v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-15" d="M82.23,319.73v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-15" d="M65.16,296.59v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-15" d="M81.44,296.59v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-15" d="M73.3,286.26v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-15" d="M65.89,265.36l-.02-1.79c-.03-2.53-2.08-4.58-4.61-4.6l-2.45-.03,2.45-.03c2.53-.03,4.58-2.07,4.61-4.6l.02-1.79.02,1.79c.03,2.53,2.08,4.58,4.61,4.6l2.45.03-2.45.03c-2.53.03-4.58,2.07-4.61,4.6l-.02,1.79Z"/>
+  <path class="cls-15" d="M79.19,265.36l-.02-1.79c-.03-2.53-2.08-4.58-4.61-4.6l-2.45-.03,2.45-.03c2.53-.03,4.58-2.07,4.61-4.6l.02-1.79.02,1.79c.03,2.53,2.08,4.58,4.61,4.6l2.45.03-2.45.03c-2.53.03-4.58,2.07-4.61,4.6l-.02,1.79Z"/>
+  <path class="cls-15" d="M65.25,252.53l-.02-1.79c-.03-2.53-2.08-4.58-4.61-4.6l-2.45-.03,2.45-.03c2.53-.03,4.58-2.07,4.61-4.6l.02-1.79.02,1.79c.03,2.53,2.08,4.58,4.61,4.6l2.45.03-2.45.03c-2.53.03-4.58,2.07-4.61,4.6l-.02,1.79Z"/>
+  <path class="cls-15" d="M79.41,252.37l-.02-1.79c-.03-2.53-2.08-4.58-4.61-4.6l-2.45-.03,2.45-.03c2.53-.03,4.58-2.07,4.61-4.6l.02-1.79.02,1.79c.03,2.53,2.08,4.58,4.61,4.6l2.45.03-2.45.03c-2.53.03-4.58,2.07-4.61,4.6l-.02,1.79Z"/>
+  <path class="cls-8" d="M73.02,229.93v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-1" d="M64.68,205.13v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-14" d="M80.97,205.13v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-6" d="M63.89,181.99v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-12" d="M80.18,181.99v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-7" d="M72.04,171.66v-.79c-.06-3.63-3-6.56-6.64-6.6l-2.03-.02,2.03-.02c3.63-.04,6.58-2.97,6.63-6.6v-.79s.02.79.02.79c.05,3.63,2.99,6.56,6.63,6.6l2.03.02-2.03.02c-3.63.04-6.58,2.97-6.63,6.6v.79Z"/>
+  <path class="cls-9" d="M64.62,150.76l-.02-1.79c-.03-2.53-2.08-4.58-4.61-4.6l-2.45-.03,2.45-.03c2.53-.03,4.58-2.07,4.61-4.6l.02-1.79.02,1.79c.03,2.53,2.08,4.58,4.61,4.6l2.45.03-2.45.03c-2.53.03-4.58,2.07-4.61,4.6l-.02,1.79Z"/>
+  <path class="cls-10" d="M77.93,150.76l-.02-1.79c-.03-2.53-2.08-4.58-4.61-4.6l-2.45-.03,2.45-.03c2.53-.03,4.58-2.07,4.61-4.6l.02-1.79.02,1.79c.03,2.53,2.08,4.58,4.61,4.6l2.45.03-2.45.03c-2.53.03-4.58,2.07-4.61,4.6l-.02,1.79Z"/>
+  <path class="cls-2" d="M63.98,137.93l-.02-1.79c-.03-2.53-2.08-4.58-4.61-4.6l-2.45-.03,2.45-.03c2.53-.03,4.58-2.07,4.61-4.6l.02-1.79.02,1.79c.03,2.53,2.08,4.58,4.61,4.6l2.45.03-2.45.03c-2.53.03-4.58,2.07-4.61,4.6l-.02,1.79Z"/>
+  <path class="cls-13" d="M78.14,137.77l-.02-1.79c-.03-2.53-2.08-4.58-4.61-4.6l-2.45-.03,2.45-.03c2.53-.03,4.58-2.07,4.61-4.6l.02-1.79.02,1.79c.03,2.53,2.08,4.58,4.61,4.6l2.45.03-2.45.03c-2.53.03-4.58,2.07-4.61,4.6l-.02,1.79Z"/>
+  <path class="cls-5" d="M81.35,94.02c-4.62.64-7.93,5.38-7.64,10.41.25,4.42,3.24,8.24,7.24,8.99-7.45.4-12.43-6.11-12.06-10.88.35-4.51,5.63-9.56,12.46-8.52Z"/>
+  <text class="cls-11" transform="translate(70.05 75.92) scale(1.07 1)"><tspan x="0" y="0">?</tspan></text>
+  <text class="cls-18" transform="translate(113.94 622.17)"><tspan x="0" y="0">common</tspan></text>
+  <text class="cls-18" transform="translate(113.94 598.92)"><tspan x="0" y="0">uncommon</tspan></text>
+  <text class="cls-18" transform="translate(113.94 575.46)"><tspan x="0" y="0">rare</tspan></text>
+  <text class="cls-18" transform="translate(113.94 549.04)"><tspan x="0" y="0">holo rare</tspan></text>
+  <text class="cls-18" transform="translate(113.94 523.11)"><tspan x="0" y="0">holo EX</tspan></text>
+  <text class="cls-18" transform="translate(113.94 498.21)"><tspan x="0" y="0">rare holo </tspan><tspan class="cls-20" x="53.95" y="0">L</tspan><tspan x="59.87" y="0">VX</tspan></text>
+  <text class="cls-18" transform="translate(113.94 468.26)"><tspan x="0" y="0">holo rare EX</tspan></text>
+  <text class="cls-18" transform="translate(115.13 444.62)"><tspan x="0" y="0">rare BREAK</tspan></text>
+  <text class="cls-18" transform="translate(115.13 423.18)"><tspan x="0" y="0">ultra rare</tspan></text>
+  <text class="cls-18" transform="translate(113.94 397.59)"><tspan x="0" y="0">rare holo GX</tspan></text>
+  <text class="cls-18" transform="translate(113.94 368.55)"><tspan x="0" y="0">rare shi</tspan><tspan class="cls-19" x="42.93" y="0">n</tspan><tspan x="49.94" y="0">y</tspan></text>
+  <text class="cls-18" transform="translate(113.94 337.98)"><tspan x="0" y="0">shi</tspan><tspan class="cls-19" x="16.67" y="0">n</tspan><tspan x="23.68" y="0">y rare V</tspan></text>
+  <text class="cls-18" transform="translate(113.94 316.56)"><tspan x="0" y="0">rare rainb</tspan><tspan class="cls-16" x="55.48" y="0">o</tspan><tspan x="62.32" y="0">w</tspan></text>
+  <text class="cls-18" transform="translate(113.94 289.13)"><tspan x="0" y="0">amazing rare</tspan></text>
+  <text class="cls-18" transform="translate(113.94 256.38)"><tspan x="0" y="0">holo rare VMAX</tspan></text>
+  <text class="cls-18" transform="translate(113.94 226.51)"><tspan x="0" y="0">shi</tspan><tspan class="cls-19" x="16.67" y="0">n</tspan><tspan x="23.68" y="0">y rare VMAX</tspan></text>
+  <text class="cls-18" transform="translate(113.94 201.61)"><tspan x="0" y="0">ace spec</tspan></text>
+  <text class="cls-18" transform="translate(113.94 174.04)"><tspan x="0" y="0">double rare</tspan></text>
+  <text class="cls-18" transform="translate(113.94 142.35)"><tspan x="0" y="0">SIR</tspan></text>
+  <text class="cls-18" transform="translate(113.94 108.77)"><tspan class="cls-19" x="0" y="0">h</tspan><tspan x="6.94" y="0">yper rare</tspan></text>
+  <text class="cls-18" transform="translate(115.13 71.22)"><tspan x="0" y="0">secret</tspan></text>
+</svg>

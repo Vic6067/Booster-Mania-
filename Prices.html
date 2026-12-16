@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prices | Booster Mania</title>
+    <link rel="stylesheet" href="https://use.typekit.net/qxt4htw.css">
+    <link rel="stylesheet" href="pricesSTYLE.css">
+</head>
+<body id="top" class="prices-page tester-layout">
+<header class="hero prices-hero">
+    <nav class="nav">
+        <div class="logo">
+            Pokemon Centre<br>
+            Booster Mania
+        </div>
+        <div class="links">
+            <a href="Index.html" aria-current="page">Home</a>
+            <a href="Pull Rates.html">Pull Rates</a>
+            <a href="Rare Distribution.html">Rare Distribution</a>
+            <a href="Types.html">Types</a>
+        </div>
+    </nav>
+    <div class="content">
+        <h1>Prices</h1>
+        
+    </div>
+</header>
+
+<main>
+    <section class="info-section prices-intro">
+        <div class="info-inner">
+            <h2>Spending per Generation</h2>
+            <span class="section-label">THE PRICE OF TCG</span>
+            <p>At first, I wanted to showcase the prices of the sets I had picked out for each generation of Pokemon. However, the data I found consistently shocased the market price
+                up to 5 years ago, and not the actual begining price of each set. For some boosters, this is okay, like Prismatic Evolution, which was only released a few years ago,
+                but for the older sets like the Base Set and Aquapolis, this proved to throw a huge problem in the validity of my data.
+            </p>
+        </div>
+    </section>
+
+    <section class="prices-showcase">
+        <div class="prices-heading">
+            <h2>Price Timelines</h2>
+            <span class="section-label">Data Visualizations</span>
+            <p>The different charts are divided by the highest prices observed over time. The data found for each box spans up to
+                5 years in the past, however some newer sets have no data up until 2025.
+            </p>
+        </div>
+
+        <div class="scroll-container">
+            <div class="photo-stage">
+                <img src="price chart 2.svg" id="img-1" class="active" alt="Gen 1-3">
+                <img src="price chart 3.svg" id="img-2" alt="Gen 4-6">
+                <img src="price chart 1.svg" id="img-3" alt="Gen 7-9">
+            </div>
+            <div class="text-column">
+                <div class="step" data-target="img-1">
+                    <span class="section-label">01</span>
+                    <h3>Generation 1 to 3</h3>
+                    <p>The general trend with the pricing of booster boxes from each set is that as it gets older, the value increases drastically, however, once the initial hype dies down
+                    , the box gains what is called the "honest price" which is what buyers usually pay for it in the market. This can be seen in the Base set and how the price drastically 
+                    fluctuates before dropping to an honest market price of around 12 thousand.
+                    </p>
+                </div>
+                <div class="step" data-target="img-2">
+                    <span class="section-label">02</span>
+                    <h3>Generation 4 to 6</h3>
+                    <p>The prices of each set from generations 4 to 6 are now much different from older sets like the Base Set and Aquapolis.
+                        This is mainly due to age, and the older generations having an older release date, therefore creating a more fluffed up value for them.
+                    </p>
+                </div>
+                <div class="step" data-target="img-3">
+                    <span class="section-label">03</span>
+                    <h3>Generation 7 to 9</h3>
+                    <p>Finally, sets that released not that long ago, like Prismatic, showcase the lowest value.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="prices-compare" id="compare">
+        <div class="prices-heading">
+            <h2>Choose two categories</h2>
+            <span class="section-label">COMPARE YOUR CARDS</span>
+            <p>Select any two of the most expensive cards in any generation to see how the price is matched between them! Card prices can be determined
+                by a number of factors, such as age, condition, rarity, as well as printing errors found while grading the card. Currently these
+                comparisons are operating on the UNGRADED version of the cards, due to some sets not having a standard graded market price.</p>
+        </div>
+
+        <div class="categories" id="categoryButtons"></div>
+
+        <div class="price-gallery">
+            <article class="price-card">
+                <h3 id="title1">Select a Set</h3>
+                <img id="image1" src="https://placehold.co/600x400?text=Choose+a+set" alt="First selected set">
+            </article>
+            <article class="price-card">
+                <h3 id="title2">Select a Set</h3>
+                <img id="image2" src="https://placehold.co/600x400?text=Choose+a+set" alt="Second selected set">
+            </article>
+        </div>
+
+        <div class="gallery-description">
+            <h3>Set notes</h3>
+            <p id="descriptionText">Choose two sets above to compare their details.</p>
+        </div>
+    </section>
+
+</main>
+
+    <script src="categories.js"></script>
+    <script>
+        const steps = document.querySelectorAll(".step");
+        const chartImages = document.querySelectorAll(".photo-stage img");
+        const categories = window.cardCategories;
+        const categoryButtons = document.getElementById("categoryButtons");
+        const selectedCategories = [];
+        const titles = ["title1", "title2"].map(id => document.getElementById(id));
+        const cardImages = ["image1", "image2"].map(id => document.getElementById(id));
+        const descriptionText = document.getElementById("descriptionText");
+        const placeholder = "https://placehold.co/600x400?text=Choose+a+set";
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                chartImages.forEach(image => image.classList.remove("active"));
+                document.getElementById(entry.target.dataset.target).classList.add("active");
+            });
+        }, { threshold: 0.5 });
+
+        steps.forEach(step => observer.observe(step));
+
+        categories.forEach((category, index) => {
+            const button = document.createElement("button");
+            button.className = "category-btn";
+            button.type = "button";
+            button.textContent = category.name;
+            button.addEventListener("click", () => selectCategory(index));
+            categoryButtons.append(button);
+        });
+
+        function selectCategory(index) {
+            if (selectedCategories.includes(index)) return;
+            if (selectedCategories.length === 2) selectedCategories.length = 0;
+            selectedCategories.push(index);
+
+            categoryButtons.querySelectorAll(".category-btn").forEach((button, i) => {
+                button.classList.toggle("active", selectedCategories.includes(i));
+            });
+
+            titles.forEach((title, i) => {
+                const category = categories[selectedCategories[i]];
+                title.textContent = category ? category.name : "Select a Set";
+                cardImages[i].src = category ? category.image : placeholder;
+            });
+
+            descriptionText.textContent = selectedCategories
+                .map(categoryIndex => categories[categoryIndex].description)
+                .join(" ");
+        }
+    </script>
+
+    <footer class="footer">
+        <div class="footer-glow"></div>
+        <div class="footer-content">
+            <span class="section-label">THANKS FOR STOPPING BY</span>
+            <div class="footer-line"></div>
+            <a href="#top" class="footer-top-button">
+                <span>↑</span> BACK TO TOP
+            </a>
+            <div class="footer-bottom">
+                <p>© 2026 BOOSTER MANIA</p>
+                <p>MADE WITH ♡ FOR POKEMON COLLECTORS</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

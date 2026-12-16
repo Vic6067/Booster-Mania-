@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 900">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #ab4a9c;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-4, .cls-6, .cls-8, .cls-10, .cls-11, .cls-16, .cls-21, .cls-22 {
+        stroke-width: 24px;
+      }
+
+      .cls-23 {
+        letter-spacing: .02em;
+      }
+
+      .cls-2 {
+        stroke-dasharray: 0 12.08;
+      }
+
+      .cls-2, .cls-3, .cls-5, .cls-7, .cls-9, .cls-12, .cls-13, .cls-15, .cls-17, .cls-18, .cls-19, .cls-20 {
+        stroke: #fff;
+      }
+
+      .cls-2, .cls-3, .cls-5, .cls-9, .cls-12, .cls-15, .cls-17, .cls-18, .cls-19, .cls-20 {
+        stroke-linecap: round;
+        stroke-width: 2px;
+      }
+
+      .cls-3 {
+        stroke-dasharray: 0 11.98;
+      }
+
+      .cls-24 {
+        fill: #ffb7d5;
+      }
+
+      .cls-24, .cls-25, .cls-26, .cls-7, .cls-27, .cls-28, .cls-13, .cls-29, .cls-30, .cls-31, .cls-32 {
+        font-size: 21px;
+      }
+
+      .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32 {
+        font-family: FranklinGothic-Demi, 'Franklin Gothic Demi';
+        font-weight: 300;
+      }
+
+      .cls-25 {
+        fill: #c43e3f;
+      }
+
+      .cls-33 {
+        letter-spacing: 0em;
+      }
+
+      .cls-4 {
+        stroke: #ffb7d5;
+      }
+
+      .cls-5 {
+        stroke-dasharray: 0 12.12;
+      }
+
+      .cls-6 {
+        stroke: #4d4d4d;
+      }
+
+      .cls-26 {
+        fill: #ffb7d5;
+      }
+
+      .cls-7, .cls-13 {
+        font-family: FranklinGothic-Book, 'Franklin Gothic Book';
+      }
+
+      .cls-7, .cls-34 {
+        letter-spacing: .05em;
+      }
+
+      .cls-27 {
+        fill: #ffc60b;
+      }
+
+      .cls-35 {
+        letter-spacing: .04em;
+      }
+
+      .cls-8 {
+        stroke: #eaeaea;
+      }
+
+      .cls-9 {
+        stroke-dasharray: 0 11.74;
+      }
+
+      .cls-36 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-37 {
+        letter-spacing: -.05em;
+      }
+
+      .cls-10 {
+        stroke: url(#Holographic_6);
+      }
+
+      .cls-28 {
+        fill: #ab4a9c;
+      }
+
+      .cls-38 {
+        letter-spacing: .01em;
+      }
+
+      .cls-39 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-40 {
+        letter-spacing: 0em;
+      }
+
+      .cls-11 {
+        stroke: #ffb7d5;
+      }
+
+      .cls-41 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-42 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-12 {
+        stroke-dasharray: 0 11.74;
+      }
+
+      .cls-43 {
+        letter-spacing: 0em;
+      }
+
+      .cls-14 {
+        stroke: #ffc60b;
+        stroke-width: 25px;
+      }
+
+      .cls-29 {
+        fill: #fff;
+      }
+
+      .cls-16 {
+        stroke: #c43e3f;
+      }
+
+      .cls-44 {
+        letter-spacing: .01em;
+      }
+
+      .cls-45 {
+        letter-spacing: 0em;
+      }
+
+      .cls-17 {
+        stroke-dasharray: 0 12.22;
+      }
+
+      .cls-18 {
+        stroke-dasharray: 0 11.85;
+      }
+
+      .cls-46 {
+        letter-spacing: .01em;
+      }
+
+      .cls-19 {
+        stroke-dasharray: 0 11.96;
+      }
+
+      .cls-30 {
+        fill: #d4d8d3;
+      }
+
+      .cls-31 {
+        fill: #3fa9f5;
+      }
+
+      .cls-47 {
+        letter-spacing: 0em;
+      }
+
+      .cls-20 {
+        stroke-dasharray: 0 12.43;
+      }
+
+      .cls-48 {
+        letter-spacing: .06em;
+      }
+
+      .cls-21 {
+        stroke: #3fa9f5;
+      }
+
+      .cls-49 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-50 {
+        letter-spacing: .01em;
+      }
+
+      .cls-22 {
+        stroke: #999;
+      }
+
+      .cls-51 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-52 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-53 {
+        fill: #2e2e2e;
+      }
+
+      .cls-32 {
+        fill: #ffdeed;
+      }
+    </style>
+    <linearGradient id="Holographic_6" data-name="Holographic 6" x1="217.2" y1="367.42" x2="595.71" y2="367.42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7db4dc"/>
+      <stop offset=".03" stop-color="#7eb8dc"/>
+      <stop offset=".06" stop-color="#84c4df"/>
+      <stop offset=".09" stop-color="#8cd9e4"/>
+      <stop offset=".1" stop-color="#91e3e7"/>
+      <stop offset=".11" stop-color="#98e3e6"/>
+      <stop offset=".15" stop-color="#afe6e4"/>
+      <stop offset=".19" stop-color="#c0e8e3"/>
+      <stop offset=".24" stop-color="#cae9e2"/>
+      <stop offset=".3" stop-color="#ceeae2"/>
+      <stop offset=".43" stop-color="#f2eedd"/>
+      <stop offset=".43" stop-color="#efebce"/>
+      <stop offset=".44" stop-color="#ede9bd"/>
+      <stop offset=".44" stop-color="#ebe7b3"/>
+      <stop offset=".45" stop-color="#ebe7b0"/>
+      <stop offset=".52" stop-color="#ebe3b0"/>
+      <stop offset=".58" stop-color="#ecd9b0"/>
+      <stop offset=".6" stop-color="#edd3b1"/>
+      <stop offset=".63" stop-color="#ecceb9"/>
+      <stop offset=".69" stop-color="#ecc2d2"/>
+      <stop offset=".7" stop-color="#ecbeda"/>
+      <stop offset=".73" stop-color="#dfb8da"/>
+      <stop offset=".84" stop-color="#afa3dd"/>
+      <stop offset=".9" stop-color="#9d9cdf"/>
+      <stop offset=".96" stop-color="#8aa9dd"/>
+      <stop offset="1" stop-color="#7db4dc"/>
+    </linearGradient>
+  </defs>
+  <g id="Layer_10" data-name="Layer 10">
+    <rect class="cls-53" x="-3" y="-2" width="1104" height="905"/>
+    <g>
+      <path class="cls-22" d="M592.17,211.06c-37.68,2.88-227.84,21.38-371.29,188.06-149.36,173.54-135.57,376.97-132.56,412.69"/>
+      <path class="cls-22" d="M135.37,812.08c-2.65-32.58-14.66-217.12,120.21-374.45,130.21-151.99,302.75-168.15,336.66-170.65"/>
+      <path class="cls-22" d="M182.42,812.36c-2.29-29.45-12.53-195.08,107.85-336.21,116.96-137.3,271.89-151.12,302.02-153.24"/>
+      <path class="cls-22" d="M229.47,812.63c-1.93-26.31-10.39-173.05,95.5-297.97,103.71-122.6,241.02-134.09,267.39-135.83"/>
+      <path class="cls-22" d="M276.52,812.9c-1.56-23.18-8.26-151.01,83.15-259.73,90.46-107.91,210.16-117.07,232.75-118.42"/>
+      <path class="cls-22" d="M323.57,813.18c-1.2-20.05-6.12-128.98,70.8-221.5,77.21-93.22,179.3-100.04,198.11-101.01"/>
+      <path class="cls-22" d="M370.62,813.45c-.83-16.91-3.99-106.95,58.45-183.26,63.96-78.52,148.44-83.01,163.48-83.59"/>
+      <path class="cls-22" d="M417.67,813.73c-.47-13.78-1.85-84.91,46.1-145.02,50.71-63.83,117.57-65.98,128.84-66.18"/>
+      <path class="cls-22" d="M464.73,814c-.11-10.64.28-62.88,33.75-106.78,37.46-49.13,86.71-48.96,94.2-48.77"/>
+    </g>
+    <path class="cls-6" d="M94,673c7.22-44.38,39.85-211.79,192-338,124.13-102.96,257.89-120.51,307.97-124.57"/>
+    <path class="cls-10" d="M227,474c26.51-37.5,83.17-106.8,180-156,75.57-38.4,145.01-49,187.84-52.12"/>
+    <path class="cls-8" d="M286,483c23.22-28.98,68.2-77.42,140-114,68.66-34.98,131.39-43.6,167.97-45.89"/>
+    <path class="cls-4" d="M346,493c24.97-25.16,69.75-63.57,136-89,43.19-16.58,82.19-22.54,111.11-24.55"/>
+    <path class="cls-1" d="M387,524c19.62-18.34,52.37-44.51,99-64,43.3-18.09,82.03-23.51,107.97-25.11"/>
+    <path class="cls-21" d="M429,556c21.13-17.36,55.5-40.82,102.85-54.73,22.83-6.71,43.72-9.73,61.25-10.93"/>
+    <path class="cls-11" d="M470,590c5.39-3.82,11.15-7.55,17.31-11.13,38.05-22.1,76.36-29.63,106.25-31.74"/>
+    <path class="cls-14" d="M511.5,626.5c9.03-5.33,21.12-11.33,36.08-15.88,18.14-5.52,34.18-6.99,45.96-7.15"/>
+    <path class="cls-16" d="M544,670c5.16-3.02,12.57-6.62,22-9,10.64-2.68,19.85-2.79,26.21-2.37"/>
+  </g>
+  <g id="Layer_13" data-name="Layer 13">
+    <g>
+      <text class="cls-25" transform="translate(617.91 670.07)"><tspan x="0" y="0">BASE</tspan></text>
+      <text class="cls-31" transform="translate(617.91 495.59)"><tspan class="cls-39" x="0" y="0">A</tspan><tspan class="cls-33" x="12.3" y="0">Q</tspan><tspan class="cls-51" x="25.82" y="0">U</tspan><tspan x="39.14" y="0">APOLIS</tspan></text>
+      <text class="cls-28" transform="translate(618.91 440.33)"><tspan x="0" y="0">HO</tspan><tspan class="cls-40" x="27.04" y="0">L</tspan><tspan x="37.41" y="0">ON</tspan></text>
+      <text class="cls-27" transform="translate(620.91 609.86)"><tspan x="0" y="0">MAJE</tspan><tspan class="cls-43" x="50.79" y="0">S</tspan><tspan x="63.08" y="0">TIC</tspan></text>
+      <text class="cls-26" transform="translate(615.91 558.7)"><tspan x="0" y="0">DR</tspan><tspan class="cls-49" x="27.42" y="0">A</tspan><tspan x="39.74" y="0">GONS</tspan></text>
+      <text class="cls-24" transform="translate(615.91 386.22)"><tspan x="0" y="0">E</tspan><tspan class="cls-42" x="11.97" y="0">V</tspan><tspan class="cls-33" x="23.36" y="0">O</tspan><tspan class="cls-45" x="36.78" y="0">L</tspan><tspan class="cls-33" x="47.21" y="0">UTIONS</tspan></text>
+      <text class="cls-30" transform="translate(616.91 328.96)"><tspan x="0" y="0">BURNING </tspan></text>
+      <text class="cls-7" transform="translate(617.91 218.49)"><tspan x="0" y="0">SHINING</tspan></text>
+      <text class="cls-32" transform="translate(616.91 271.59)"><tspan x="0" y="0">PRISM</tspan><tspan class="cls-37" x="62.8" y="0">A</tspan><tspan x="74.5" y="0">TIC</tspan></text>
+      <text class="cls-25" transform="translate(910.16 669.83)"><tspan class="cls-36" x="0" y="0">3</tspan><tspan class="cls-35" x="11.98" y="0">1</tspan><tspan x="25.03" y="0">.32%</tspan></text>
+      <text class="cls-31" transform="translate(909.16 495.69)"><tspan class="cls-44" x="0" y="0">4</tspan><tspan x="12.57" y="0">4.62%</tspan></text>
+      <text class="cls-28" transform="translate(908.16 440.76)"><tspan x="0" y="0">45.05%</tspan></text>
+      <text class="cls-27" transform="translate(909.16 613.62)"><tspan x="0" y="0">38.00%</tspan></text>
+      <text class="cls-26" transform="translate(910.16 554.77)"><tspan class="cls-52" x="0" y="0">4</tspan><tspan class="cls-35" x="12.08" y="0">1</tspan><tspan x="25.13" y="0">.</tspan><tspan class="cls-41" x="30.54" y="0">4</tspan><tspan x="42.61" y="0">1%</tspan></text>
+      <text class="cls-24" transform="translate(909.16 388.63)"><tspan x="0" y="0">46.02%</tspan></text>
+      <text class="cls-30" transform="translate(909.16 328.73)"><tspan x="0" y="0">53.85%</tspan></text>
+      <text class="cls-13" transform="translate(905.16 219.6)"><tspan class="cls-48" x="0" y="0">8</tspan><tspan class="cls-34" x="13.53" y="0">4</tspan><tspan class="cls-46" x="26.89" y="0">.</tspan><tspan class="cls-23" x="32.37" y="0">1</tspan><tspan class="cls-34" x="45.06" y="0">0%</tspan></text>
+      <text class="cls-32" transform="translate(909.16 273.05)"><tspan x="0" y="0">56</tspan><tspan class="cls-38" x="24.63" y="0">.</tspan><tspan class="cls-50" x="30.33" y="0">1</tspan><tspan x="42.88" y="0">1%</tspan></text>
+      <g>
+        <line class="cls-15" x1="706.75" y1="213" x2="706.75" y2="213"/>
+        <line class="cls-17" x1="718.97" y1="213" x2="896.17" y2="213"/>
+        <line class="cls-15" x1="902.28" y1="213" x2="902.28" y2="213"/>
+      </g>
+      <g>
+        <line class="cls-15" x1="735.61" y1="269.06" x2="735.61" y2="269.06"/>
+        <line class="cls-19" x1="747.57" y1="269.06" x2="897.02" y2="269.06"/>
+        <line class="cls-15" x1="903" y1="269.06" x2="903" y2="269.06"/>
+      </g>
+      <g>
+        <line class="cls-15" x1="711.37" y1="323.06" x2="711.37" y2="323.06"/>
+        <line class="cls-3" x1="723.35" y1="323.06" x2="897.01" y2="323.06"/>
+        <line class="cls-15" x1="903" y1="323.06" x2="903" y2="323.06"/>
+      </g>
+      <g>
+        <line class="cls-15" x1="741.46" y1="380.06" x2="741.46" y2="380.06"/>
+        <line class="cls-20" x1="753.88" y1="380.06" x2="896.79" y2="380.06"/>
+        <line class="cls-15" x1="903" y1="380.06" x2="903" y2="380.06"/>
+      </g>
+      <g>
+        <line class="cls-15" x1="691.71" y1="431.06" x2="691.71" y2="431.06"/>
+        <line class="cls-9" x1="703.44" y1="431.06" x2="897.13" y2="431.06"/>
+        <line class="cls-15" x1="903" y1="431.06" x2="903" y2="431.06"/>
+      </g>
+      <g>
+        <line class="cls-15" x1="733.36" y1="487.06" x2="733.36" y2="487.06"/>
+        <line class="cls-5" x1="745.48" y1="487.06" x2="896.94" y2="487.06"/>
+        <line class="cls-15" x1="903" y1="487.06" x2="903" y2="487.06"/>
+      </g>
+      <g>
+        <line class="cls-15" x1="715.14" y1="550.06" x2="715.14" y2="550.06"/>
+        <line class="cls-12" x1="726.88" y1="550.06" x2="897.13" y2="550.06"/>
+        <line class="cls-15" x1="903" y1="550.06" x2="903" y2="550.06"/>
+      </g>
+      <g>
+        <line class="cls-15" x1="721.79" y1="605.06" x2="721.79" y2="605.06"/>
+        <line class="cls-2" x1="733.87" y1="605.06" x2="896.96" y2="605.06"/>
+        <line class="cls-15" x1="903" y1="605.06" x2="903" y2="605.06"/>
+      </g>
+      <g>
+        <line class="cls-15" x1="677.82" y1="663.06" x2="677.82" y2="663.06"/>
+        <line class="cls-18" x1="689.67" y1="663.06" x2="897.07" y2="663.06"/>
+        <line class="cls-15" x1="903" y1="663.06" x2="903" y2="663.06"/>
+      </g>
+      <text class="cls-29" transform="translate(617.68 100.59)"><tspan x="0" y="0">Di</tspan><tspan class="cls-47" x="19.19" y="0">s</tspan><tspan x="29.29" y="0">tribution of Rare </tspan><tspan x="0" y="25.2">Cards in Sets</tspan></text>
+    </g>
+  </g>
+</svg>

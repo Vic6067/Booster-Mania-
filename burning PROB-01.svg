@@ -1,0 +1,718 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 900">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Holographic_6-89);
+      }
+
+      .cls-2 {
+        fill: url(#Holographic_6-52);
+      }
+
+      .cls-3 {
+        fill: url(#Holographic_6-82);
+      }
+
+      .cls-4 {
+        fill: url(#Holographic_6-43);
+      }
+
+      .cls-5 {
+        fill: url(#Holographic_6-48);
+      }
+
+      .cls-6 {
+        fill: url(#Holographic_6-22);
+      }
+
+      .cls-7 {
+        fill: url(#Holographic_6-51);
+      }
+
+      .cls-8 {
+        fill: url(#Holographic_6-49);
+      }
+
+      .cls-9 {
+        fill: url(#Holographic_6-86);
+      }
+
+      .cls-10 {
+        fill: url(#Holographic_6-83);
+      }
+
+      .cls-11 {
+        fill: url(#Holographic_6-59);
+      }
+
+      .cls-12 {
+        fill: url(#Holographic_6-6);
+      }
+
+      .cls-13 {
+        fill: url(#Holographic_6-13);
+      }
+
+      .cls-14 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-15 {
+        fill: url(#Holographic_6-19);
+      }
+
+      .cls-16 {
+        fill: url(#Holographic_6-2);
+      }
+
+      .cls-17 {
+        fill: url(#Holographic_6-10);
+      }
+
+      .cls-18 {
+        fill: url(#Holographic_6-20);
+      }
+
+      .cls-19 {
+        fill: url(#Holographic_6-38);
+      }
+
+      .cls-20 {
+        fill: url(#Holographic_6-71);
+      }
+
+      .cls-21 {
+        fill: url(#Holographic_6-12);
+      }
+
+      .cls-22 {
+        fill: url(#Holographic_6-77);
+      }
+
+      .cls-23 {
+        fill: url(#Holographic_6-15);
+      }
+
+      .cls-24 {
+        fill: url(#Holographic_6-37);
+      }
+
+      .cls-25 {
+        fill: #99f;
+        font-family: LouvettePixel-Light, LouvettePixel;
+        font-size: 108px;
+        font-weight: 300;
+      }
+
+      .cls-26 {
+        fill: url(#Holographic_6-68);
+      }
+
+      .cls-27 {
+        fill: url(#Holographic_6-14);
+      }
+
+      .cls-28 {
+        fill: url(#Holographic_6-61);
+      }
+
+      .cls-29 {
+        fill: url(#Holographic_6-5);
+      }
+
+      .cls-30 {
+        fill: url(#Holographic_6-45);
+      }
+
+      .cls-31 {
+        fill: url(#Holographic_6-16);
+      }
+
+      .cls-32 {
+        fill: url(#Holographic_6-31);
+      }
+
+      .cls-33 {
+        fill: url(#Holographic_6-75);
+      }
+
+      .cls-34 {
+        fill: url(#Holographic_6-76);
+      }
+
+      .cls-35 {
+        fill: url(#Holographic_6-3);
+      }
+
+      .cls-36 {
+        fill: url(#Holographic_6-70);
+      }
+
+      .cls-37 {
+        fill: url(#Holographic_6-64);
+      }
+
+      .cls-38 {
+        fill: url(#Holographic_6-84);
+      }
+
+      .cls-39 {
+        fill: url(#Holographic_6-32);
+      }
+
+      .cls-40 {
+        fill: url(#Holographic_6-4);
+      }
+
+      .cls-41 {
+        fill: url(#Holographic_6-27);
+      }
+
+      .cls-42 {
+        fill: url(#Holographic_6-53);
+      }
+
+      .cls-43 {
+        fill: url(#Holographic_6-85);
+      }
+
+      .cls-44 {
+        fill: url(#Holographic_6-8);
+      }
+
+      .cls-45 {
+        fill: url(#Holographic_6-24);
+      }
+
+      .cls-46 {
+        fill: #fff;
+        font-family: FranklinGothic-Book, 'Franklin Gothic Book';
+        font-size: 24px;
+      }
+
+      .cls-47 {
+        fill: url(#Holographic_6-50);
+      }
+
+      .cls-48 {
+        fill: url(#Holographic_6-78);
+      }
+
+      .cls-49 {
+        fill: url(#Holographic_6-25);
+      }
+
+      .cls-50 {
+        fill: url(#Holographic_6-33);
+      }
+
+      .cls-51 {
+        fill: url(#Holographic_6-60);
+      }
+
+      .cls-52 {
+        fill: url(#Holographic_6-11);
+      }
+
+      .cls-53 {
+        fill: url(#Holographic_6-9);
+      }
+
+      .cls-54 {
+        fill: url(#Holographic_6-66);
+      }
+
+      .cls-55 {
+        fill: url(#Holographic_6);
+      }
+
+      .cls-56 {
+        fill: url(#Holographic_6-35);
+      }
+
+      .cls-57 {
+        fill: url(#Holographic_6-80);
+      }
+
+      .cls-58 {
+        fill: url(#Holographic_6-7);
+      }
+
+      .cls-59 {
+        fill: url(#Holographic_6-26);
+      }
+
+      .cls-60 {
+        fill: url(#Holographic_6-58);
+      }
+
+      .cls-61 {
+        fill: url(#Holographic_6-54);
+      }
+
+      .cls-62 {
+        fill: url(#Holographic_6-65);
+      }
+
+      .cls-63 {
+        fill: url(#Holographic_6-18);
+      }
+
+      .cls-64 {
+        fill: url(#Holographic_6-73);
+      }
+
+      .cls-65 {
+        fill: url(#Holographic_6-23);
+      }
+
+      .cls-66 {
+        fill: url(#Holographic_6-29);
+      }
+
+      .cls-67 {
+        fill: url(#Holographic_6-79);
+      }
+
+      .cls-68 {
+        fill: url(#Holographic_6-41);
+      }
+
+      .cls-69 {
+        fill: #999;
+      }
+
+      .cls-70 {
+        fill: url(#Holographic_6-30);
+      }
+
+      .cls-71 {
+        fill: url(#Holographic_6-55);
+      }
+
+      .cls-72 {
+        fill: url(#Holographic_6-74);
+      }
+
+      .cls-73 {
+        fill: url(#Holographic_6-67);
+      }
+
+      .cls-74 {
+        fill: url(#Holographic_6-81);
+      }
+
+      .cls-75 {
+        fill: url(#Holographic_6-39);
+      }
+
+      .cls-76 {
+        fill: url(#Holographic_6-17);
+      }
+
+      .cls-77 {
+        fill: url(#Holographic_6-28);
+      }
+
+      .cls-78 {
+        fill: url(#Holographic_6-34);
+      }
+
+      .cls-79 {
+        fill: url(#Holographic_6-47);
+      }
+
+      .cls-80 {
+        fill: url(#Holographic_6-63);
+      }
+
+      .cls-81 {
+        fill: url(#Holographic_6-42);
+      }
+
+      .cls-82 {
+        fill: url(#Holographic_6-36);
+      }
+
+      .cls-83 {
+        fill: url(#Holographic_6-72);
+      }
+
+      .cls-84 {
+        fill: url(#Holographic_6-69);
+      }
+
+      .cls-85 {
+        fill: url(#Holographic_6-87);
+      }
+
+      .cls-86 {
+        fill: url(#Holographic_6-46);
+      }
+
+      .cls-87 {
+        fill: url(#Holographic_6-62);
+      }
+
+      .cls-88 {
+        fill: url(#Holographic_6-40);
+      }
+
+      .cls-89 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-90 {
+        fill: url(#Holographic_6-44);
+      }
+
+      .cls-91 {
+        fill: url(#Holographic_6-57);
+      }
+
+      .cls-92 {
+        fill: url(#Holographic_6-88);
+      }
+
+      .cls-93 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-94 {
+        fill: url(#Holographic_6-21);
+      }
+
+      .cls-95 {
+        fill: url(#Holographic_6-56);
+      }
+
+      .cls-96 {
+        fill: #2e2e2e;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="50.22" y1="412.01" x2="81.05" y2="381.18" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7db4dc"/>
+      <stop offset=".03" stop-color="#7eb8dc"/>
+      <stop offset=".06" stop-color="#84c4df"/>
+      <stop offset=".09" stop-color="#8cd9e4"/>
+      <stop offset=".1" stop-color="#91e3e7"/>
+      <stop offset=".11" stop-color="#98e3e6"/>
+      <stop offset=".15" stop-color="#afe6e4"/>
+      <stop offset=".19" stop-color="#c0e8e3"/>
+      <stop offset=".24" stop-color="#cae9e2"/>
+      <stop offset=".3" stop-color="#ceeae2"/>
+      <stop offset=".43" stop-color="#f2eedd"/>
+      <stop offset=".43" stop-color="#efebce"/>
+      <stop offset=".44" stop-color="#ede9bd"/>
+      <stop offset=".44" stop-color="#ebe7b3"/>
+      <stop offset=".45" stop-color="#ebe7b0"/>
+      <stop offset=".52" stop-color="#ebe3b0"/>
+      <stop offset=".58" stop-color="#ecd9b0"/>
+      <stop offset=".6" stop-color="#edd3b1"/>
+      <stop offset=".63" stop-color="#ecceb9"/>
+      <stop offset=".69" stop-color="#ecc2d2"/>
+      <stop offset=".7" stop-color="#ecbeda"/>
+      <stop offset=".73" stop-color="#dfb8da"/>
+      <stop offset=".84" stop-color="#afa3dd"/>
+      <stop offset=".9" stop-color="#9d9cdf"/>
+      <stop offset=".96" stop-color="#8aa9dd"/>
+      <stop offset="1" stop-color="#7db4dc"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="107.53" y1="412.01" x2="138.36" y2="381.18" xlink:href="#linear-gradient"/>
+    <linearGradient id="Holographic_6" data-name="Holographic 6" x1="50.55" y1="459.91" x2="81.38" y2="429.08" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7db4dc"/>
+      <stop offset=".03" stop-color="#7eb8dc"/>
+      <stop offset=".06" stop-color="#84c4df"/>
+      <stop offset=".09" stop-color="#8cd9e4"/>
+      <stop offset=".1" stop-color="#91e3e7"/>
+      <stop offset=".11" stop-color="#98e3e6"/>
+      <stop offset=".15" stop-color="#afe6e4"/>
+      <stop offset=".19" stop-color="#c0e8e3"/>
+      <stop offset=".24" stop-color="#cae9e2"/>
+      <stop offset=".3" stop-color="#ceeae2"/>
+      <stop offset=".43" stop-color="#f2eedd"/>
+      <stop offset=".43" stop-color="#efebce"/>
+      <stop offset=".44" stop-color="#ede9bd"/>
+      <stop offset=".44" stop-color="#ebe7b3"/>
+      <stop offset=".45" stop-color="#ebe7b0"/>
+      <stop offset=".52" stop-color="#ebe3b0"/>
+      <stop offset=".58" stop-color="#ecd9b0"/>
+      <stop offset=".6" stop-color="#edd3b1"/>
+      <stop offset=".63" stop-color="#ecceb9"/>
+      <stop offset=".69" stop-color="#ecc2d2"/>
+      <stop offset=".7" stop-color="#ecbeda"/>
+      <stop offset=".73" stop-color="#dfb8da"/>
+      <stop offset=".84" stop-color="#afa3dd"/>
+      <stop offset=".9" stop-color="#9d9cdf"/>
+      <stop offset=".96" stop-color="#8aa9dd"/>
+      <stop offset="1" stop-color="#7db4dc"/>
+    </linearGradient>
+    <linearGradient id="Holographic_6-2" data-name="Holographic 6" x1="107.86" y1="459.91" x2="138.69" y2="429.08" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-3" data-name="Holographic 6" x1="163.97" y1="460.4" x2="194.8" y2="429.57" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-4" data-name="Holographic 6" x1="221.08" y1="460.64" x2="251.91" y2="429.81" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-5" data-name="Holographic 6" x1="278.39" y1="460.64" x2="309.22" y2="429.81" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-6" data-name="Holographic 6" x1="334.49" y1="461.13" x2="365.33" y2="430.3" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-7" data-name="Holographic 6" x1="393.11" y1="461.25" x2="423.94" y2="430.42" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-8" data-name="Holographic 6" x1="450.42" y1="461.25" x2="481.25" y2="430.42" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-9" data-name="Holographic 6" x1="506.53" y1="461.74" x2="537.36" y2="430.91" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-10" data-name="Holographic 6" x1="563.64" y1="461.99" x2="594.47" y2="431.16" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-11" data-name="Holographic 6" x1="50.38" y1="506.91" x2="81.22" y2="476.08" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-12" data-name="Holographic 6" x1="107.7" y1="506.91" x2="138.53" y2="476.08" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-13" data-name="Holographic 6" x1="163.8" y1="507.4" x2="194.63" y2="476.57" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-14" data-name="Holographic 6" x1="220.91" y1="507.65" x2="251.74" y2="476.82" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-15" data-name="Holographic 6" x1="278.22" y1="507.65" x2="309.06" y2="476.82" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-16" data-name="Holographic 6" x1="334.33" y1="508.14" x2="365.16" y2="477.31" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-17" data-name="Holographic 6" x1="392.95" y1="508.26" x2="423.78" y2="477.43" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-18" data-name="Holographic 6" x1="450.26" y1="508.26" x2="481.09" y2="477.43" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-19" data-name="Holographic 6" x1="506.36" y1="508.75" x2="537.2" y2="477.92" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-20" data-name="Holographic 6" x1="563.47" y1="508.99" x2="594.31" y2="478.16" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-21" data-name="Holographic 6" x1="49.98" y1="559.01" x2="80.81" y2="528.18" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-22" data-name="Holographic 6" x1="107.29" y1="559.01" x2="138.12" y2="528.18" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-23" data-name="Holographic 6" x1="163.4" y1="559.5" x2="194.23" y2="528.67" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-24" data-name="Holographic 6" x1="220.51" y1="559.74" x2="251.34" y2="528.91" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-25" data-name="Holographic 6" x1="277.82" y1="559.74" x2="308.65" y2="528.91" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-26" data-name="Holographic 6" x1="333.93" y1="560.23" x2="364.76" y2="529.4" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-27" data-name="Holographic 6" x1="392.54" y1="560.35" x2="423.37" y2="529.52" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-28" data-name="Holographic 6" x1="449.85" y1="560.35" x2="480.68" y2="529.52" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-29" data-name="Holographic 6" x1="505.96" y1="560.84" x2="536.79" y2="530.01" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-30" data-name="Holographic 6" x1="563.07" y1="561.09" x2="593.9" y2="530.26" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-31" data-name="Holographic 6" x1="50.25" y1="608.57" x2="81.08" y2="577.74" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-32" data-name="Holographic 6" x1="107.56" y1="608.57" x2="138.39" y2="577.74" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-33" data-name="Holographic 6" x1="163.67" y1="609.06" x2="194.5" y2="578.23" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-34" data-name="Holographic 6" x1="220.78" y1="609.31" x2="251.61" y2="578.47" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-35" data-name="Holographic 6" x1="278.09" y1="609.31" x2="308.92" y2="578.47" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-36" data-name="Holographic 6" x1="334.19" y1="609.79" x2="365.03" y2="578.96" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-37" data-name="Holographic 6" x1="392.81" y1="609.92" x2="423.64" y2="579.09" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-38" data-name="Holographic 6" x1="450.12" y1="609.92" x2="480.95" y2="579.09" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-39" data-name="Holographic 6" x1="506.23" y1="610.41" x2="537.06" y2="579.58" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-40" data-name="Holographic 6" x1="563.34" y1="610.65" x2="594.17" y2="579.82" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-41" data-name="Holographic 6" x1="50.73" y1="657.05" x2="81.57" y2="626.21" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-42" data-name="Holographic 6" x1="108.05" y1="657.05" x2="138.88" y2="626.21" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-43" data-name="Holographic 6" x1="164.15" y1="657.54" x2="194.98" y2="626.7" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-44" data-name="Holographic 6" x1="221.26" y1="657.78" x2="252.09" y2="626.95" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-45" data-name="Holographic 6" x1="278.57" y1="657.78" x2="309.41" y2="626.95" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-46" data-name="Holographic 6" x1="334.68" y1="658.27" x2="365.51" y2="627.44" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-47" data-name="Holographic 6" x1="393.3" y1="658.39" x2="424.13" y2="627.56" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-48" data-name="Holographic 6" x1="450.61" y1="658.39" x2="481.44" y2="627.56" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-49" data-name="Holographic 6" x1="506.71" y1="658.88" x2="537.55" y2="628.05" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-50" data-name="Holographic 6" x1="563.82" y1="659.13" x2="594.66" y2="628.29" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-51" data-name="Holographic 6" x1="51.06" y1="704.94" x2="81.89" y2="674.11" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-52" data-name="Holographic 6" x1="108.37" y1="704.94" x2="139.2" y2="674.11" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-53" data-name="Holographic 6" x1="164.48" y1="705.43" x2="195.31" y2="674.6" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-54" data-name="Holographic 6" x1="221.59" y1="705.67" x2="252.42" y2="674.84" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-55" data-name="Holographic 6" x1="278.9" y1="705.67" x2="309.73" y2="674.84" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-56" data-name="Holographic 6" x1="335.01" y1="706.16" x2="365.84" y2="675.33" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-57" data-name="Holographic 6" x1="393.62" y1="706.29" x2="424.45" y2="675.45" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-58" data-name="Holographic 6" x1="450.93" y1="706.29" x2="481.76" y2="675.45" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-59" data-name="Holographic 6" x1="507.04" y1="706.77" x2="537.87" y2="675.94" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-60" data-name="Holographic 6" x1="564.15" y1="707.02" x2="594.98" y2="676.19" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-61" data-name="Holographic 6" x1="50.9" y1="751.95" x2="81.73" y2="721.12" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-62" data-name="Holographic 6" x1="108.21" y1="751.95" x2="139.04" y2="721.12" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-63" data-name="Holographic 6" x1="164.32" y1="752.44" x2="195.15" y2="721.6" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-64" data-name="Holographic 6" x1="221.43" y1="752.68" x2="252.26" y2="721.85" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-65" data-name="Holographic 6" x1="278.74" y1="752.68" x2="309.57" y2="721.85" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-66" data-name="Holographic 6" x1="334.84" y1="753.17" x2="365.68" y2="722.34" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-67" data-name="Holographic 6" x1="393.46" y1="753.29" x2="424.29" y2="722.46" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-68" data-name="Holographic 6" x1="450.77" y1="753.29" x2="481.6" y2="722.46" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-69" data-name="Holographic 6" x1="506.88" y1="753.78" x2="537.71" y2="722.95" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-70" data-name="Holographic 6" x1="563.99" y1="754.03" x2="594.82" y2="723.2" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-71" data-name="Holographic 6" x1="50.49" y1="804.04" x2="81.32" y2="773.21" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-72" data-name="Holographic 6" x1="107.8" y1="804.04" x2="138.63" y2="773.21" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-73" data-name="Holographic 6" x1="163.91" y1="804.53" x2="194.74" y2="773.7" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-74" data-name="Holographic 6" x1="221.02" y1="804.77" x2="251.85" y2="773.94" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-75" data-name="Holographic 6" x1="278.33" y1="804.77" x2="309.16" y2="773.94" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-76" data-name="Holographic 6" x1="334.44" y1="805.26" x2="365.27" y2="774.43" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-77" data-name="Holographic 6" x1="393.05" y1="805.39" x2="423.88" y2="774.55" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-78" data-name="Holographic 6" x1="450.36" y1="805.39" x2="481.19" y2="774.55" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-79" data-name="Holographic 6" x1="506.47" y1="805.87" x2="537.3" y2="775.04" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-80" data-name="Holographic 6" x1="563.58" y1="806.12" x2="594.41" y2="775.29" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-81" data-name="Holographic 6" x1="51.51" y1="859.47" x2="82.34" y2="828.64" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-82" data-name="Holographic 6" x1="108.82" y1="859.47" x2="139.65" y2="828.64" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-83" data-name="Holographic 6" x1="164.93" y1="859.96" x2="195.76" y2="829.12" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-84" data-name="Holographic 6" x1="222.04" y1="860.2" x2="252.87" y2="829.37" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-85" data-name="Holographic 6" x1="278.43" y1="859.48" x2="309.26" y2="828.64" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-86" data-name="Holographic 6" x1="334.54" y1="859.96" x2="365.37" y2="829.13" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-87" data-name="Holographic 6" x1="393.15" y1="860.09" x2="423.98" y2="829.26" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-88" data-name="Holographic 6" x1="450.46" y1="860.09" x2="481.29" y2="829.26" xlink:href="#Holographic_6"/>
+    <linearGradient id="Holographic_6-89" data-name="Holographic 6" x1="506.57" y1="860.58" x2="537.4" y2="829.74" xlink:href="#Holographic_6"/>
+  </defs>
+  <g id="Layer_10" data-name="Layer 10">
+    <rect class="cls-96" x="-9" y="-1" width="1132" height="927"/>
+  </g>
+  <g id="burning_shadows" data-name="burning shadows">
+    <text class="cls-25" transform="translate(701 275.66)"><tspan x="0" y="0">53.85%</tspan></text>
+    <text class="cls-46" transform="translate(705.71 320.53)"><tspan x="0" y="0">: of pulling a rare ca</tspan><tspan class="cls-93" x="200.39" y="0">r</tspan><tspan x="207.91" y="0">d or </tspan><tspan x="0" y="28.8">higher</tspan></text>
+    <g>
+      <rect class="cls-69" x="44.94" y="39.8" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="102.25" y="39.8" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="158.36" y="40.29" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="215.47" y="40.54" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="272.78" y="40.54" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="328.89" y="41.03" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="387.5" y="41.15" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="444.81" y="41.15" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="500.92" y="41.64" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="558.03" y="41.88" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="45.27" y="87.7" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="102.58" y="87.7" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="158.69" y="88.19" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="215.8" y="88.43" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="273.11" y="88.43" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="329.22" y="88.92" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="387.83" y="89.04" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="445.14" y="89.04" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="501.25" y="89.53" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="558.36" y="89.78" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="45.76" y="136.17" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="103.07" y="136.17" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="159.17" y="136.66" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="216.28" y="136.91" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="273.59" y="136.91" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="329.7" y="137.4" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="388.32" y="137.52" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="445.63" y="137.52" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="501.73" y="138.01" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="558.84" y="138.25" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="46.08" y="184.07" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="103.39" y="184.07" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="159.5" y="184.56" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="216.61" y="184.8" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="273.92" y="184.8" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="330.03" y="185.29" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="388.64" y="185.41" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="445.95" y="185.41" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="502.06" y="185.9" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="559.17" y="186.15" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="45.92" y="231.07" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="103.23" y="231.07" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="159.34" y="231.56" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="216.45" y="231.81" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="273.76" y="231.81" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="329.87" y="232.3" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="388.48" y="232.42" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="445.79" y="232.42" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="501.9" y="232.91" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="559.01" y="233.15" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="46.39" y="281.39" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="103.7" y="281.39" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="159.81" y="281.88" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="216.92" y="282.12" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="274.23" y="282.12" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="330.34" y="282.61" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="388.95" y="282.74" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="446.26" y="282.74" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="502.37" y="283.23" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="559.48" y="283.47" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="46.72" y="329.28" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="104.03" y="329.28" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="160.13" y="329.77" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="217.24" y="330.02" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="274.55" y="330.02" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="330.66" y="330.51" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="389.28" y="330.63" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="446.59" y="330.63" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="502.69" y="331.12" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="559.8" y="331.36" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-89" x="47.2" y="377.76" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-14" x="104.51" y="377.76" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="160.62" y="378.25" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="217.73" y="378.49" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="275.04" y="378.49" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="331.15" y="378.98" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="389.76" y="379.1" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="447.07" y="379.1" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="503.18" y="379.59" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-69" x="560.29" y="379.84" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-55" x="47.53" y="425.65" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-16" x="104.84" y="425.65" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-35" x="160.95" y="426.14" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-40" x="218.06" y="426.39" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-29" x="275.37" y="426.39" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-12" x="331.47" y="426.88" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-58" x="390.09" y="427" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-44" x="447.4" y="427" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-53" x="503.51" y="427.49" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-17" x="560.62" y="427.73" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-52" x="47.37" y="472.66" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-21" x="104.68" y="472.66" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-13" x="160.78" y="473.15" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-27" x="217.89" y="473.39" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-23" x="275.2" y="473.39" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-31" x="331.31" y="473.88" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-76" x="389.93" y="474" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-63" x="447.24" y="474" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-15" x="503.34" y="474.49" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-18" x="560.45" y="474.74" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-94" x="46.96" y="524.75" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-6" x="104.27" y="524.75" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-65" x="160.38" y="525.24" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-45" x="217.49" y="525.49" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-49" x="274.8" y="525.49" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-59" x="330.91" y="525.98" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-41" x="389.52" y="526.1" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-77" x="446.83" y="526.1" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-66" x="502.94" y="526.59" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-70" x="560.05" y="526.83" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-32" x="47.23" y="574.32" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-39" x="104.54" y="574.32" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-50" x="160.65" y="574.81" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-78" x="217.76" y="575.05" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-56" x="275.07" y="575.05" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-82" x="331.17" y="575.54" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-24" x="389.79" y="575.66" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-19" x="447.1" y="575.66" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-75" x="503.21" y="576.15" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-88" x="560.32" y="576.4" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-68" x="47.71" y="622.79" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-81" x="105.03" y="622.79" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-4" x="161.13" y="623.28" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-90" x="218.24" y="623.53" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-30" x="275.55" y="623.53" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-86" x="331.66" y="624.01" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-79" x="390.28" y="624.14" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-5" x="447.59" y="624.14" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-8" x="503.69" y="624.63" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-47" x="560.8" y="624.87" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-7" x="48.04" y="670.68" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-2" x="105.35" y="670.68" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-42" x="161.46" y="671.17" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-61" x="218.57" y="671.42" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-71" x="275.88" y="671.42" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-95" x="331.99" y="671.91" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-91" x="390.6" y="672.03" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-60" x="447.91" y="672.03" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-11" x="504.02" y="672.52" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-51" x="561.13" y="672.76" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-28" x="47.88" y="717.69" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-87" x="105.19" y="717.69" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-80" x="161.3" y="718.18" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-37" x="218.41" y="718.43" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-62" x="275.72" y="718.43" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-54" x="331.82" y="718.91" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-73" x="390.44" y="719.04" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-26" x="447.75" y="719.04" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-84" x="503.86" y="719.53" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-36" x="560.97" y="719.77" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-20" x="47.47" y="769.78" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-83" x="104.78" y="769.78" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-64" x="160.89" y="770.27" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-72" x="218" y="770.52" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-33" x="275.31" y="770.52" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-34" x="331.42" y="771.01" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-22" x="390.03" y="771.13" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-48" x="447.34" y="771.13" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-67" x="503.45" y="771.62" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-57" x="560.56" y="771.86" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-74" x="48.49" y="825.21" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-3" x="105.8" y="825.21" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-10" x="161.91" y="825.7" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-38" x="219.02" y="825.95" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-43" x="275.41" y="825.22" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-9" x="331.52" y="825.71" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-85" x="390.13" y="825.83" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-92" x="447.44" y="825.83" width="36.87" height="37.68" rx="11" ry="11"/>
+      <rect class="cls-1" x="503.55" y="826.32" width="36.87" height="37.68" rx="11" ry="11"/>
+    </g>
+  </g>
+</svg>
