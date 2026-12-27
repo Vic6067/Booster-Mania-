@@ -14,6 +14,7 @@
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
     cursor: url("cursor.png"), auto;
 }
 
@@ -24,6 +25,8 @@ html:active, body:active {
 
 body {
     min-width: 320px;
+    max-width: 100%;
+    overflow-x: hidden;
     background: #2b2b2d;
     color: #f7f7f7;
     font-family: Arial, Helvetica, sans-serif;
@@ -506,42 +509,77 @@ h1 {
 
 }
 
+@media (max-width: 760px) {
+    .page-content {
+        grid-template-columns: 1fr;
+    }
+
+    .page-content p {
+        max-width: 100%;
+    }
+
+    .gallery-heading {
+        width: 70%;
+        margin-right: 0;
+    }
+
+    .info-right .info-inner > p,
+    .info-left .info-inner > p {
+        max-width: 100%;
+        margin-left: 0;
+    }
+
+    .colophon-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
 /* for phones */
 
 @media (max-width: 600px) {
 
     .nav {
-        min-height: 58px;
+        min-height: 64px;
         align-items: flex-start;
         padding: 7px 12px;
     }
 
     .logo {
-        flex: 0 0 90px;
+        flex: 0 0 82px;
+        font-size: 11px;
     }
 
     .links {
         width: auto;
-        max-width: calc(100% - 100px);
-        gap: 7px 13px;
+        max-width: calc(100% - 94px);
+        gap: 4px 10px;
         justify-content: flex-end;
     }
 
     .links a {
         font-size: 9px;
+        line-height: 1.4;
+        padding: 2px 0;
     }
 
     .hero {
-        min-height: 420px;
-        height: 420px;
+        min-height: 440px;
+        height: 440px;
     }
 
     .content {
-        padding: 150px 20px 20px;
+        padding: 118px 20px 20px;
     }
 
     h1 {
-        font-size: clamp(70px, 19vw, 92px);
+        max-width: calc(100vw - 40px);
+        font-size: clamp(64px, 19vw, 92px);
+        line-height: 0.9;
     }
 
     /* Welcome section */
@@ -556,8 +594,22 @@ h1 {
     }
 
     .page-content > img {
-        height: 230px;
+        height: clamp(180px, 58vw, 230px);
         width: 100%;
+    }
+
+    .page-content p,
+    .gallery-heading p,
+    .info-section p {
+        max-width: 100%;
+        font-size: 15px;
+    }
+
+    .page-content h2,
+    .gallery-heading h2,
+    .info-section h2,
+    .colophon h2 {
+        font-size: clamp(23px, 7vw, 30px);
     }
 
     /* Gallery */
@@ -567,23 +619,36 @@ h1 {
         padding: 40px 0 30px;
     }
 
+    .gallery-section > br {
+        display: none;
+    }
+
     .gallery-heading {
-        width: 58%;
+        width: 100%;
         min-width: 0;
-        margin: 0 0 28px auto;
+        margin: 0 0 28px;
     }
 
     .gallery {
         grid-template-columns: repeat(2, 1fr);
-        gap: 12px;
+        gap: 14px 10px;
     }
 
     .gallery img {
-        height: 190px;
+        height: auto;
     }
 
     .gallery .holo-card {
-        height: 190px;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 0.72;
+    }
+
+    .gallery-heading h2::before,
+    .welcome-text h2::after,
+    .info-left h2::after,
+    .info-right h2::before {
+        display: none;
     }
 
     /* Information sections */
@@ -591,6 +656,26 @@ h1 {
     .info-section {
         width: calc(100% - 40px);
         padding: 30px 0;
+    }
+
+    .info-inner,
+    .info-left .info-inner,
+    .info-right .info-inner {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        text-align: left;
+    }
+
+    .info-right h2 {
+        margin-left: 0;
+    }
+
+    .info-right .info-inner > p,
+    .info-left .info-inner > p {
+        max-width: 100%;
+        margin-left: 0;
+        text-align: left;
     }
 
     /* Scroll image section */
@@ -787,6 +872,61 @@ h1 {
 
     .footer-links {
         gap: 20px;
+    }
+
+    .footer-line {
+        margin: 36px 0 28px;
+    }
+
+    .footer-top-button {
+        max-width: 100%;
+        margin-top: 20px;
+    }
+
+    .footer-bottom {
+        margin-top: 45px;
+    }
+}
+
+@media (max-width: 380px) {
+    .nav {
+        gap: 6px;
+        padding-inline: 10px;
+    }
+
+    .logo {
+        flex-basis: 76px;
+    }
+
+    .links {
+        max-width: calc(100% - 86px);
+        gap: 2px 8px;
+    }
+
+    .links a {
+        font-size: 8px;
+    }
+
+    .content {
+        padding-top: 124px;
+        padding-inline: 16px;
+    }
+
+    h1 {
+        max-width: calc(100vw - 32px);
+        font-size: clamp(58px, 18vw, 68px);
+    }
+
+    .page-content,
+    .gallery-section,
+    .info-section {
+        width: calc(100% - 32px);
+    }
+
+    .colophon,
+    .cool-footer {
+        padding-left: 16px;
+        padding-right: 16px;
     }
 
     .footer-line {
