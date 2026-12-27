@@ -7,6 +7,7 @@
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
      cursor: url("cursor.png"), auto;
 }
 
@@ -14,6 +15,8 @@ body {
     background: #2e2e2e;
     font-family: Arial, sans-serif;
     width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
     color: #ffffff;
    
 }
@@ -1026,6 +1029,7 @@ h1 {
 
 .tester-layout .photo-stage {
     top: 90px;
+    align-self: start;
     aspect-ratio: 1.65 / 1;
     border: 1px solid #4b8aff80;
     border-radius: 24px;
@@ -1202,37 +1206,41 @@ h1 {
 
 @media (max-width: 650px) {
     .tester-layout .hero {
-        min-height: 420px;
-        height: 420px;
+        min-height: 440px;
+        height: 440px;
     }
 
     .tester-layout .nav {
-        min-height: 58px;
+        min-height: 64px;
         align-items: flex-start;
         padding: 7px 12px;
     }
 
     .tester-layout .logo {
-        flex: 0 0 90px;
+        flex: 0 0 82px;
+        font-size: 11px;
     }
 
     .tester-layout .links {
         width: auto;
-        max-width: calc(100% - 100px);
+        max-width: calc(100% - 94px);
         justify-content: flex-end;
-        gap: 7px 13px;
+        gap: 4px 10px;
     }
 
     .tester-layout .links a {
         font-size: 9px;
+        line-height: 1.4;
     }
 
     .tester-layout .hero .content {
-        padding: 150px 20px 20px;
+        padding: 118px 20px 20px;
     }
 
     .tester-layout .hero .content h1 {
-        font-size: clamp(70px, 19vw, 92px);
+        margin: 0;
+        font-size: clamp(64px, 20vw, 92px);
+        line-height: 0.9;
     }
 
     .tester-layout .prices-intro,
@@ -1249,6 +1257,8 @@ h1 {
 
     .tester-layout .prices-intro .info-inner {
         max-width: 720px;
+        margin: 0;
+        text-align: left;
     }
 
     .tester-layout .prices-showcase {
@@ -1272,28 +1282,60 @@ h1 {
     }
 
     .tester-layout .scroll-container {
-        grid-template-columns: 1fr;
+        display: block;
         gap: 20px;
     }
 
     .tester-layout .photo-stage {
         position: relative;
         top: auto;
-        aspect-ratio: 2 / 1;
+        z-index: 20;
+        aspect-ratio: 1.35 / 1;
+        align-self: start;
+        margin-bottom: 20px;
+    }
+
+    .tester-layout .photo-stage.is-pinned {
+        position: fixed;
+        top: 64px;
+        z-index: 20;
+        margin: 0;
+    }
+
+    .tester-layout .text-column {
+        position: relative;
+        z-index: 1;
     }
 
     .tester-layout .step {
-        min-height: 260px;
+        min-height: 0;
         padding: 30px 0;
     }
 
+    .tester-layout .step p,
+    .tester-layout .prices-intro p,
+    .tester-layout .prices-heading p {
+        max-width: 100%;
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .tester-layout .prices-intro h2,
+    .tester-layout .prices-heading h2,
+    .tester-layout .step h3 {
+        font-size: clamp(23px, 7vw, 30px);
+    }
+
+    .tester-layout .prices-showcase .prices-heading {
+        max-width: 100%;
+    }
+
     .tester-layout .prices-compare .prices-heading h2 {
-        max-width: calc(100% - 90px);
+        max-width: 100%;
     }
 
     .tester-layout .prices-compare .prices-heading h2::after {
-        left: calc(100% + 10px);
-        width: 80px;
+        display: none;
     }
 
     .tester-layout .categories {
@@ -1301,9 +1343,81 @@ h1 {
         margin-bottom: 28px;
     }
 
+    .tester-layout .category-btn {
+        max-width: 100%;
+        min-height: 38px;
+        white-space: normal;
+    }
+
     .tester-layout .price-gallery {
         grid-template-columns: 1fr;
         gap: 16px;
+    }
+
+    .tester-layout .price-card {
+        padding: 12px;
+        border-radius: 16px;
+    }
+
+    .tester-layout .gallery-description {
+        padding: 18px;
+    }
+
+    .footer {
+        padding: 75px 16px 25px;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 380px) {
+    .tester-layout .nav {
+        gap: 6px;
+        padding-inline: 10px;
+    }
+
+    .tester-layout .logo {
+        flex-basis: 76px;
+    }
+
+    .tester-layout .links {
+        max-width: calc(100% - 86px);
+        gap: 2px 8px;
+    }
+
+    .tester-layout .links a {
+        font-size: 8px;
+    }
+
+    .tester-layout .hero .content {
+        padding: 124px 16px 20px;
+    }
+
+    .tester-layout .hero .content h1 {
+        max-width: calc(100vw - 32px);
+        font-size: clamp(58px, 18vw, 68px);
+    }
+
+    .tester-layout .prices-intro,
+    .tester-layout .prices-showcase,
+    .tester-layout .prices-compare {
+        width: calc(100% - 32px);
+    }
+
+    .tester-layout .photo-stage {
+        aspect-ratio: 1.25 / 1;
+    }
+
+    .footer {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .footer-line {
+        margin: 40px 0 30px;
     }
 }
 
