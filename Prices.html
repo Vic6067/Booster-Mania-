@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prices | Booster Mania</title>
     <link rel="stylesheet" href="https://use.typekit.net/qxt4htw.css">
-    <link rel="stylesheet" href="pricesSTYLE.css">
+    <link rel="stylesheet" href="styleTEST.css">
 </head>
 <body id="top" class="prices-page tester-layout">
 <header class="hero prices-hero">
@@ -130,6 +130,42 @@
         }, { threshold: 0.5 });
 
         steps.forEach(step => observer.observe(step));
+
+        const scrollContainer = document.querySelector(".scroll-container");
+        const photoStage = document.querySelector(".photo-stage");
+        const textColumn = document.querySelector(".text-column");
+
+        function syncPinnedChart() {
+            if (window.innerWidth > 650) {
+                photoStage.classList.remove("is-pinned");
+                textColumn.style.removeProperty("margin-top");
+                photoStage.style.removeProperty("left");
+                photoStage.style.removeProperty("width");
+                return;
+            }
+
+            const containerBounds = scrollContainer.getBoundingClientRect();
+            const stageHeight = photoStage.offsetHeight;
+            const shouldPin = containerBounds.top < 64 && containerBounds.bottom > stageHeight + 84;
+
+            if (shouldPin) {
+                const containerWidth = scrollContainer.getBoundingClientRect().width;
+                const containerLeft = scrollContainer.getBoundingClientRect().left;
+                photoStage.classList.add("is-pinned");
+                photoStage.style.left = `${containerLeft}px`;
+                photoStage.style.width = `${containerWidth}px`;
+                textColumn.style.marginTop = `${stageHeight + 20}px`;
+            } else {
+                photoStage.classList.remove("is-pinned");
+                textColumn.style.removeProperty("margin-top");
+                photoStage.style.removeProperty("left");
+                photoStage.style.removeProperty("width");
+            }
+        }
+
+        window.addEventListener("scroll", syncPinnedChart, { passive: true });
+        window.addEventListener("resize", syncPinnedChart);
+        syncPinnedChart();
 
         categories.forEach((category, index) => {
             const button = document.createElement("button");
